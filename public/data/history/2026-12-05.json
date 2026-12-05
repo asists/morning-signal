@@ -1,0 +1,237 @@
+{
+  "meta": {
+    "mode": "live",
+    "generated_at": "2026-12-05T13:11:06.276799+09:00",
+    "article_count": 70,
+    "model": "gemini-3.5-flash-lite",
+    "message": "실제 뉴스와 Gemini 분석이 연결되었습니다.",
+    "collection_warnings": [],
+    "error": ""
+  },
+  "headline": "대외 AI 규제 리스크와 미국 통상 압박 속 증시 변동성 지속",
+  "deck": "미국 대중국 반도체 통제 및 트럼프 대통령의 관세 압박이 이어지는 가운데, SK하이닉스의 미국 낸드 공장 철회설 등 대외 노이즈가 국내 반도체 업계에 부담을 주고 있습니다.",
+  "highlight": "미국 대중국 반도체 통제 및 트럼프 대통령의 관세 압박이 이어지는 가운데",
+  "change_from_yesterday": "미국 S&P 500(-1.47%)과 나스닥(-2.37%)이 하락했고, 미 10년물 국채금리는 5.02%, 원/달러 환율은 1,322.7원을 기록했습니다.",
+  "stories": [
+    {
+      "category": "AI·반도체",
+      "impact": "높음",
+      "title": "SK하이닉스, 미국 60조 원 규모 낸드 공장 철회 계획 및 대중 수출규제 여파",
+      "summary": "미국 정부의 대중국 반도체 장비 수출통제와 장비 수출 허가 지연으로 인해 SK하이닉스가 미국 뉴욕 낸드 공장 투자 계획을 철회할 계획인 것으로 보도되었습니다.",
+      "why": "미국의 대중국 반도체 통제가 국내 주요 반도체 기업의 글로벌 생산 및 투자 전략 전반에 직접적인 차질을 빚고 있기 때문입니다.",
+      "korea": "미국 장비 반입 불확실성과 대미 투자 계획 차질은 국내 반도체 대형주의 투자 심리와 외국인 수급에 부정적으로 작용할 수 있습니다.",
+      "investor_view": "미국의 대중국 통제 정책과 반도체 장비 수출 허가 진행 상황을 주시하고, 대형 반도체주의 수급 이탈 여부를 확인해야 합니다.",
+      "sources": [
+        {
+          "id": 10,
+          "publisher": "M-I",
+          "title": "로이터 \"SK하이닉스, 미국 60조원 규모 낸드 공장 철회 계획\"",
+          "url": "https://www.m-i.kr/news/articleView.html?idxno=2027457",
+          "published_at": "2026-12-05T13:06:00+09:00"
+        },
+        {
+          "id": 32,
+          "publisher": "BLOTER",
+          "title": "SK하이닉스, 美 대중 수출규제에 뉴욕 낸드공장 계획 철회",
+          "url": "https://www.bloter.net/news/articleView.html?idxno=680543",
+          "published_at": "2026-12-05T13:00:00+09:00"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "category": "AI·반도체",
+      "impact": "높음",
+      "title": "트럼프 미 대통령, 미국 내 미 공장 건설 거부 시 최대 300% 관세 경고",
+      "summary": "도널드 트럼프 미국 대통령이 반도체와 AI 등 첨단기술 분야에서 미국 내 공장을 짓지 않을 경우 최대 300%의 관세를 부과하겠다고 재차 경고했습니다.",
+      "why": "미국 중심의 첨단 산업 공급망 재편과 자국 내 투자 압박을 극대화하려는 통상 정책 기조에 따른 것입니다.",
+      "korea": "대미 수출 비중이 높은 국내 반도체 및 첨단 제조업체들에 강력한 통상 압박 요인으로 작용하며 비용 부담을 가중시킬 수 있습니다.",
+      "investor_view": "미국의 관세 및 통상 압박 수위에 따른 수출 관련주들의 변동성 확대에 유의해야 합니다.",
+      "sources": [
+        {
+          "id": 7,
+          "publisher": "MBNMONEY",
+          "title": "트럼프 “미국에 공장 안 지으면 최대 300% 관세”…한국 등 겨냥 재차 ...",
+          "url": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005977583",
+          "published_at": "2026-12-05T13:08:00+09:00"
+        },
+        {
+          "id": 8,
+          "publisher": "JOONGANGENEWS",
+          "title": "트럼프 \"미국에 공장 안 지으면 최대 300% 관세\"...한국도 거론",
+          "url": "https://www.joongangenews.com/news/articleView.html?idxno=569111",
+          "published_at": "2026-12-05T13:08:00+09:00"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "category": "금리·채권",
+      "impact": "보통",
+      "title": "미 연준 금리 인상 경계 및 트럼프의 금리 인하 압박 공존",
+      "summary": "미국 고용보고서 발표를 앞두고 연준의 12월 기준금리 인상 전망이 우세한 가운데, 트럼프 대통령은 연준을 향해 노골적인 금리 인하 압박을 가했습니다.",
+      "why": "고용 증가세 둔화에도 실업률 하락과 인플레이션 압력이 지속되면서 통화정책 방향을 둘러싼 불확실성이 커졌기 때문입니다.",
+      "korea": "미 국채금리와 달러화 움직임에 따라 원/달러 환율과 외국인 자금 유출입 변동성이 확대될 수 있습니다.",
+      "investor_view": "미국 금리 결정과 환율 변동에 따른 외국인 수급 변화를 점검해야 합니다.",
+      "sources": [
+        {
+          "id": 2,
+          "publisher": "COINREADERS",
+          "title": "[코인 예측] 비트코인(BTC) 3만 5,000달러 확률 34%…양자 공포에 하루 새...",
+          "url": "http://coinreaders.com/276173",
+          "published_at": "2026-12-05T13:10:00+09:00"
+        },
+        {
+          "id": 28,
+          "publisher": "RADIOKOREA",
+          "title": "12월4일 이브닝 뉴스 헤드라인",
+          "url": "https://www.radiokorea.com/news/article.php?uid=511727",
+          "published_at": "2026-12-05T13:00:00+09:00"
+        },
+        {
+          "id": 29,
+          "publisher": "FORTUNEKOREA",
+          "title": "일자리 줄었는데 실업률도 하락…美 경제의 이상한 셈법",
+          "url": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55002",
+          "published_at": "2026-12-05T13:00:00+09:00"
+        },
+        {
+          "id": 38,
+          "publisher": "MUNHWA",
+          "title": "[속보] 트럼프 “연준 사고방식 바꿔야”...금리인하 노골적 압박",
+          "url": "https://www.munhwa.com/article/11636473?ref=naver",
+          "published_at": "2026-12-05T12:56:00+09:00"
+        }
+      ],
+      "source_count": 4
+    }
+  ],
+  "overnight_summary": "뉴욕증시는 AI 수익성 우려와 젠슨 황 관련 노이즈, 연준의 금리 정책 경계감이 겹치며 S&P 500(-1.47%)과 나스닥(-2.37%)이 하락 마감했습니다.",
+  "overnight_facts": [
+    {
+      "label": "S&P 500",
+      "value": "7,297.07 (-1.47%)"
+    },
+    {
+      "label": "NASDAQ",
+      "value": "24,186.78 (-2.37%)"
+    },
+    {
+      "label": "미 10년물 국채금리",
+      "value": "5.02% (-1.06%)"
+    }
+  ],
+  "stance": {
+    "title": "대외 통상·규제 리스크 속 방어적 수급 점검",
+    "summary": "미국의 대중국 반도체 규제와 통상 압박이 가중되는 가운데, 국내 증시는 환율과 외국인 수급 변동성에 대비한 보수적 리스크 관리가 필요합니다.",
+    "attitude": "보수적",
+    "interest": "반도체 장비 수출 허가 및 미국 통상 정책 관련 뉴스",
+    "caution": "미국의 고강도 관세 위협 및 대중국 반도체 통제 확대에 따른 실물 경제·수출 전이",
+    "execution": "대형 반도체주 및 수출주의 외국인 수급 이탈 여부 확인 후 선별 대응"
+  },
+  "schedule": [],
+  "weekly": {
+    "title": "대외 AI 노이즈와 통상 압박에 따른 변동성 장세",
+    "summary": "최근 7일간 데이터 기준, 오픈AI 쇼크와 미국의 대중국 반도체 규제 및 통상 압박이 겹치며 지수 변동성이 확대되는 흐름을 보였습니다.",
+    "themes": [
+      "미국의 대중국 반도체 수출 통제",
+      "트럼프 통상 압박 및 관세 우려",
+      "연준 금리 정책 및 환율 변동성"
+    ]
+  },
+  "monthly": {
+    "title": "반도체 수출 호조와 대외 규제 리스크의 공존",
+    "summary": "최근 30일 데이터 기준, 반도체 수출 증가세와 정부의 첨단 산업 육성 정책에도 불구하고 미국의 대외 규제와 금리 인상 경계감이 상방을 제한하는 양상입니다.",
+    "watch": [
+      "미국 연준의 금리 결정 및 통화정책 기조",
+      "글로벌 AI 생태계 및 반도체 수출 지표",
+      "원/달러 환율 및 외국인 수급 추이"
+    ]
+  },
+  "risks": [
+    "미국의 대중국 반도체 장비 통제 및 대미 투자 관련 추가 제재 가화",
+    "미 연준의 추가 금리 인상 및 국채금리 급등에 따른 환율 상승"
+  ],
+  "metrics": [
+    {
+      "label": "공포·탐욕",
+      "value": "40 · 공포",
+      "change": "-7",
+      "tone": "negative",
+      "source": "CNN",
+      "as_of": "2026-12-05T13:11:06.383837+09:00"
+    },
+    {
+      "label": "VIX",
+      "value": "21.67",
+      "change": "+17.39%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-05T06:15:00+09:00"
+    },
+    {
+      "label": "S&P 500",
+      "value": "7,297.07",
+      "change": "-1.47%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-05T06:00:00+09:00"
+    },
+    {
+      "label": "NASDAQ",
+      "value": "24,186.78",
+      "change": "-2.37%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-05T07:15:59+09:00"
+    },
+    {
+      "label": "KOSPI",
+      "value": "5,241.55",
+      "change": "-5.01%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-04T20:05:40+09:00"
+    },
+    {
+      "label": "KOSDAQ",
+      "value": "711.39",
+      "change": "-5.92%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-04T15:00:00+09:00"
+    },
+    {
+      "label": "미 10년물",
+      "value": "5.02%",
+      "change": "-1.06%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-05T04:59:54+09:00"
+    },
+    {
+      "label": "달러인덱스",
+      "value": "104.94",
+      "change": "-0.09%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-05T06:59:59+09:00"
+    },
+    {
+      "label": "원/달러",
+      "value": "1,322.7원",
+      "change": "+0.48%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-05T12:30:37+09:00"
+    },
+    {
+      "label": "WTI",
+      "value": "$83.07",
+      "change": "-1.53%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-05T06:59:58+09:00"
+    }
+  ]
+}
