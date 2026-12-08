@@ -1,0 +1,225 @@
+{
+  "meta": {
+    "mode": "live",
+    "generated_at": "2026-12-08T17:05:40.837654+09:00",
+    "article_count": 70,
+    "model": "gemini-3.5-flash-lite",
+    "message": "실제 뉴스와 Gemini 분석이 연결되었습니다.",
+    "collection_warnings": [],
+    "error": ""
+  },
+  "headline": "코스피·코스닥 반등 속 KT-엔비디아 6G 협력 및 환율 움직임 주목",
+  "deck": "국내 증시가 낙폭을 딛고 반등세를 보인 가운데, KT와 엔비디아의 피지컬 AI 및 6G 공동 연구 소식이 전해졌습니다. 원·달러 환율은 소폭 상승하며 1320원대에서 움직이고 있습니다.",
+  "highlight": "국내 증시가 낙폭을 딛고 반등세를 보인 가운데",
+  "change_from_yesterday": "코스피는 전일 대비 +2.00% 상승한 5,328.41, 코스닥은 +3.15% 오른 729.53을 기록했으며, 원/달러 환율은 1,322.5원으로 마감했습니다.",
+  "stories": [
+    {
+      "category": "AI·반도체",
+      "impact": "보통",
+      "title": "KT, 엔비디아와 손잡고 피지컬 AI 겨냥 6G 통신 기술 공동 연구",
+      "summary": "KT가 엔비디아와 협력하여 로봇과 산업 설비 등 피지컬 AI 확산에 대비한 6세대 이동통신 핵심 기술을 공동 연구하고 통신국사에 GPU를 실증하기로 했습니다.",
+      "why": "AI 컴퓨팅과 통신 인프라의 결합을 통해 차세대 네트워크 기술을 확보하고 데이터 처리 효율을 높이기 위한 행보입니다.",
+      "korea": "국내 통신 및 AI 인프라 관련 기업들의 기술 고도화와 협력 기대감을 높이는 요인입니다.",
+      "investor_view": "관련 통신 및 AI 인프라 장비주의 수급 변화와 실증 사업 진척도를 확인해야 합니다.",
+      "sources": [
+        {
+          "id": 4,
+          "publisher": "TODAYECONOMIC",
+          "title": "KT·엔비디아, ‘피지컬 AI’ 겨냥 6G 공동 연구…통신국사에 GPU 실증",
+          "url": "https://www.todayeconomic.com/news/article.html?no=33185",
+          "published_at": "2026-12-08T17:04:00+09:00"
+        },
+        {
+          "id": 9,
+          "publisher": "POPCORNNEWS",
+          "title": "KT, 통신망에 AI 연산 접목…엔비디아와 6G 기술 협력",
+          "url": "http://www.popcornnews.net/news/articleView.html?idxno=143273",
+          "published_at": "2026-12-08T17:04:00+09:00"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "category": "환율·수급",
+      "impact": "보통",
+      "title": "코스피 2%·코스닥 3%대 강세 속 원·달러 환율 1320원대 기록",
+      "summary": "전일 급락을 딛고 국내 증시가 코스피 2%, 코스닥 3크대 강세를 보이며 반등에 성공했으며, 서울 외환시장에서 원·달러 환율은 1320.2원을 기록했습니다.",
+      "why": "글로벌 증시 변동성 속에서도 자본시장 제도 개선과 국내 증시 자체의 상승 동력 및 저가 매수세가 유입된 결과입니다.",
+      "korea": "환율이 소폭 상승세를 보이는 가운데 외국인과 기관의 수급 유입 방향성이 지수 지지력에 영향을 미칩니다.",
+      "investor_view": "환율 변동에 따른 외국인 수급 추이와 지수 반등세의 지속 여부를 점검해야 합니다.",
+      "sources": [
+        {
+          "id": 1,
+          "publisher": "MEDIAWATCH",
+          "title": "[증시 인싸잇] 급락 딛고 반등 성공... 코스피 2%·코스닥 3%대 강세",
+          "url": "https://www.mediawatch.kr/news/article.html?no=262066",
+          "published_at": "2026-12-08T17:04:00+09:00"
+        },
+        {
+          "id": 2,
+          "publisher": "HANSBIZ",
+          "title": "[마감] 현대제철부터 동국제강까지…철강주 모처럼 달렸다",
+          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=891765",
+          "published_at": "2026-12-08T17:04:00+09:00"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "category": "산업",
+      "impact": "낮음",
+      "title": "대한항공 등 방산기업 K-DEX 2026 참가해 AI 무인체계 비전 공개",
+      "summary": "대한항공이 '대한민국 국제지상군방위산업전'(K-DEX 2026)에 참가해 인공지능 기반의 미래 무인체계 비전과 첨단 항공우주 기술력을 선보였습니다.",
+      "why": "방위산업과 첨단 AI 기술의 융합을 통해 미래 군사력 건설 및 관련 기술 비전을 제시하기 위함입니다.",
+      "korea": "국내 방산 및 항공우주 관련 기업들의 중장기 성장 모멘텀을 가늠하는 계기가 됩니다.",
+      "investor_view": "방산 및 무인체계 관련 종목들의 수주 가시성과 정책 모멘텀에 주목할 필요가 있습니다.",
+      "sources": [
+        {
+          "id": 39,
+          "publisher": "BUSINESSPLUS",
+          "title": "대한항공, K-DEX 2026서 AI 무인체계 공개…HD현대중공업과 함정용 무인...",
+          "url": "https://www.businessplus.kr/news/articleView.html?idxno=121148",
+          "published_at": "2026-12-08T17:02:00+09:00"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "overnight_summary": "뉴욕증시는 S&P 500(-1.02%)과 나스닥(-1.49%)이 하락 마감한 가운데, 미 10년물 국채금리는 5.00%를 기록하며 변동성을 보였습니다.",
+  "overnight_facts": [
+    {
+      "label": "S&P 500",
+      "value": "7,222.54 (-1.02%)"
+    },
+    {
+      "label": "NASDAQ",
+      "value": "23,826.03 (-1.49%)"
+    },
+    {
+      "label": "미 10년물 국채금리",
+      "value": "5.00% (-0.36%)"
+    }
+  ],
+  "stance": {
+    "title": "지수 반등 속 대외 매크로 및 환율 변동성 경계",
+    "summary": "국내 증시가 반등에 성공했으나 뉴욕증시 조정과 환율 움직임이 이어지고 있어 선별적인 접근이 필요합니다.",
+    "attitude": "신중한 리스크 관리",
+    "interest": "실적 개선 기대주 및 AI·통신 인프라 협력 관련주",
+    "caution": "원·달러 환율 상승 및 대외 증시 하방 압력",
+    "execution": "지수 반등 시 수급 유입 강도와 환율 추이를 확인하며 대응"
+  },
+  "schedule": [
+    {
+      "time": "2026-12-08 ~ 2026-12-11",
+      "event": "대한민국 국제지상군방위산업전(K-DEX 2026) 개최",
+      "note": "경기도 고양시 킨텍스 제2전시장"
+    }
+  ],
+  "weekly": {
+    "title": "글로벌 AI 규제 및 금리 경계 속 지수 등락 반복",
+    "summary": "최근 7일간 데이터 기준, 대외 AI 노이즈와 연준 금리 인상 경계감이 맞물리며 변동성이 컸으나 국내 증시는 저가 매수세와 함께 반등을 시도하고 있습니다.",
+    "themes": [
+      "대외 AI 규제 및 실적 우려",
+      "원·달러 환율 및 금리 변동",
+      "국내 반도체 및 AI 인프라 수급",
+      "주주환원 정책 및 자본시장 개선"
+    ]
+  },
+  "monthly": {
+    "title": "대외 통상 압박과 AI 생태계 변화 속 국내 증시 공방",
+    "summary": "데이터 축적 중인 최근 30일간 증시는 5000선 안팎에서 대외 AI 투자 회의론과 규제 리스크, 정부의 첨단 산업 육성 정책이 혼재된 흐름을 보였습니다.",
+    "watch": [
+      "미국 연준 금리 결정 및 FOMC 회의 결과",
+      "대중국 반도체 수출 통제 및 통상 리스크",
+      "국내 반도체 수출 및 실적 개선세",
+      "원·달러 환율 및 외국인 수급 동향"
+    ]
+  },
+  "risks": [
+    "미 연준의 추가 금리 인상 및 고금리 장기화 우려 심화",
+    "대외 AI 투자 심리 위축 및 추가 규제 리스크 확산",
+    "원·달러 환율 상승에 따른 외국인 자금 이탈 가능성"
+  ],
+  "metrics": [
+    {
+      "label": "공포·탐욕",
+      "value": "32 · 공포",
+      "change": "+0",
+      "tone": "negative",
+      "source": "CNN",
+      "as_of": "2026-12-08T17:05:40.959697+09:00"
+    },
+    {
+      "label": "VIX",
+      "value": "23.26",
+      "change": "+7.34%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-08T06:15:01+09:00"
+    },
+    {
+      "label": "S&P 500",
+      "value": "7,222.54",
+      "change": "-1.02%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-08T06:37:39+09:00"
+    },
+    {
+      "label": "NASDAQ",
+      "value": "23,826.03",
+      "change": "-1.49%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-08T07:15:59+09:00"
+    },
+    {
+      "label": "KOSPI",
+      "value": "5,328.41",
+      "change": "+2.00%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-08T15:30:40+09:00"
+    },
+    {
+      "label": "KOSDAQ",
+      "value": "729.53",
+      "change": "+3.15%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-08T15:32:40+09:00"
+    },
+    {
+      "label": "미 10년물",
+      "value": "5.00%",
+      "change": "-0.36%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-08T04:59:52+09:00"
+    },
+    {
+      "label": "달러인덱스",
+      "value": "104.72",
+      "change": "+0.07%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-08T16:55:34+09:00"
+    },
+    {
+      "label": "원/달러",
+      "value": "1,322.5원",
+      "change": "+0.50%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-08T17:05:34+09:00"
+    },
+    {
+      "label": "WTI",
+      "value": "$82.06",
+      "change": "+0.58%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-08T16:55:35+09:00"
+    }
+  ]
+}
