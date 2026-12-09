@@ -1,0 +1,224 @@
+{
+  "meta": {
+    "mode": "live",
+    "generated_at": "2026-12-09T16:34:51.970278+09:00",
+    "article_count": 70,
+    "model": "gemini-3.5-flash-lite",
+    "message": "실제 뉴스와 Gemini 분석이 연결되었습니다.",
+    "collection_warnings": [],
+    "error": ""
+  },
+  "headline": "코스피, FOMC 경계 및 AI 투자 심리 위축에 1%대 하락 마감",
+  "deck": "연방공개시장위원회(FOMC) 회의를 앞둔 경계감과 인공지능(AI) 관련 투자 심리 위축이 겹치며 국내 증시가 약세를 보였습니다. 외국인과 기관의 동반 순매도가 지수를 끌어내렸습니다.",
+  "highlight": "연방공개시장위원회(FOMC) 회의를 앞둔 경계감",
+  "change_from_yesterday": "코스피는 전일 대비 -1.27% 하락한 5,260.88, 코스닥은 -0.67% 내린 724.63을 기록했으며, 원/달러 환율은 1,320.5원으로 마감했습니다.",
+  "stories": [
+    {
+      "category": "증시·매크로",
+      "impact": "높음",
+      "title": "슈퍼 목요일 앞둔 코스피 1%대 하락…외국인·기관 동반 매도",
+      "summary": "연방공개시장위원회(FOMC) 회의를 하루 앞둔 경계감 속에서 AI 투자 심리 위축이 이어지며 삼성전자와 SK하이닉스 등 반도체 대형주가 약세를 보였고 외국인과 기관이 동반 순매도에 나서며 코스피가 하락했습니다.",
+      "why": "미국 연준의 연내 마지막 금리 결정을 앞둔 관망세와 글로벌 AI 투자 불확실성이 국내 증시 전반의 투자 심리를 냉각시켰기 때문입니다.",
+      "korea": "금리 인상 및 대외 AI 노이즈 경계감이 달러 강세 압력으로 작용하며 외국인 수급 이탈을 유발했고, 지수 전반의 하방 압력으로 이어졌습니다.",
+      "investor_view": "FOMC 결과와 환율 방향성을 확인하기 전까지는 대형 반도체주 중심의 보수적인 접근이 필요합니다.",
+      "sources": [
+        {
+          "id": 1,
+          "publisher": "BIZ",
+          "title": "‘슈퍼 목요일’ 앞두고 코스피 1.27% 하락…외국인·기관 동반 ‘팔자...",
+          "url": "https://biz.heraldcorp.com/article/10964454?ref=naver",
+          "published_at": "2026-12-09T16:34:00+09:00"
+        },
+        {
+          "id": 4,
+          "publisher": "GETNEWS",
+          "title": "코스피, '슈퍼 목요일' 직전 1%대 ↓…코스닥 약보합",
+          "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890143",
+          "published_at": "2026-12-09T16:34:00+09:00"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "category": "산업·기술",
+      "impact": "보통",
+      "title": "통신 3사 '6G 비전 페스트' 참가…AI-RAN 및 피지컬 AI 비전 공개",
+      "summary": "국내 통신 3사가 6G 비전 페스트 행사에 참석해 기지국에 AI 연산 기능을 더한 AI-RAN과 피지컬 AI 등 차세대 네트워크 기술과 비전을 선보였습니다.",
+      "why": "통신 인프라가 단순 데이터 전송을 넘어 AI 연산 중심의 차세대 네트워크로 진화하는 산업적 요구를 반영한 결과입니다.",
+      "korea": "통신 및 네트워크 장비, AI 솔루션 관련 기업들의 기술 고도화 흐름을 지켜봐야 합니다.",
+      "investor_view": "단기 지수 변동성과 무관하게 차세대 통신 및 인프라 관련 모멘텀 보유 종목을 선별하는 시각이 요구됩니다.",
+      "sources": [
+        {
+          "id": 6,
+          "publisher": "METROSEOUL",
+          "title": "이통3사 ‘6G 비전 페스트’ 총출동… AI-RAN·피지컬 AI 선봬",
+          "url": "https://www.metroseoul.co.kr/article/20261209500930",
+          "published_at": "2026-12-09T16:34:00+09:00"
+        },
+        {
+          "id": 31,
+          "publisher": "WIKILEAKS-KR",
+          "title": "[WIKI 현장] 공장 로봇·드론·CCTV 연계…SKT가 보여준 AI네트워크의 '미...",
+          "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196033",
+          "published_at": "2026-12-09T16:32:00+09:00"
+        },
+        {
+          "id": 38,
+          "publisher": "DATASOM",
+          "title": "정재헌 SKT CEO \"6G 기반 AI 국제 고속도로 구축하겠다\"",
+          "url": "https://www.datasom.co.kr/news/articleView.html?idxno=211213",
+          "published_at": "2026-12-09T16:32:00+09:00"
+        }
+      ],
+      "source_count": 3
+    },
+    {
+      "category": "소재·공급망",
+      "impact": "보통",
+      "title": "우주·AI 수요 급증 속 게르마늄 가격 상승…고려아연 등 공급망 수혜 주목",
+      "summary": "우주 산업과 AI 데이터센터 확충으로 게르마늄 수요가 늘어나는 가운데 중국의 수출 통제로 공급이 제한되면서 선제적으로 관련 공장을 신설한 고려아연 등이 주목받고 있습니다.",
+      "why": "첨단 산업 핵심 원자재의 공급망 리스크와 중국의 통제 정책이 맞물려 희소 원자재의 가치가 부각되고 있습니다.",
+      "korea": "원자재 공급망 차질과 가격 변동에 민감한 소재·부품 관련 업종의 수급 변화를 주시해야 합니다.",
+      "investor_view": "원자재 수급 이슈에 따른 관련 종목의 단기 변동성 확대에 유의해야 합니다.",
+      "sources": [
+        {
+          "id": 24,
+          "publisher": "서울경제",
+          "title": "게르마늄 가격 급등…‘선제 투자’ 고려아연 몸값도 치솟아",
+          "url": "https://www.sedaily.com/article/20124733?ref=naver",
+          "published_at": "2026-12-09T16:33:00+09:00"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "overnight_summary": "뉴욕증시는 S&P 500과 나스닥이 각각 상승세를 보인 반면, 국내 증시는 FOMC 경계감과 AI 섹터 투자 심리 약화로 외국인과 기관의 매도세가 출회되며 하락 마감했습니다.",
+  "overnight_facts": [
+    {
+      "label": "KOSPI",
+      "value": "5,260.88 (-1.27%)"
+    },
+    {
+      "label": "S&P 500",
+      "value": "7,257.08 (+0.48%)"
+    },
+    {
+      "label": "원/달러 환율",
+      "value": "1,320.5원 (+0.67%)"
+    }
+  ],
+  "stance": {
+    "title": "FOMC 경계와 AI 노이즈 속 보수적 리스크 관리",
+    "summary": "미 연준의 금리 결정을 앞둔 관망세와 대외 AI 투자 심리 위축이 겹치면서 지수 변동성이 커진 국면입니다.",
+    "attitude": "보수적 대응",
+    "interest": "FOMC 결과 및 외국인 수급 동향",
+    "caution": "대외 AI 노이즈 및 환율 변동성 확대",
+    "execution": "지수 방향성 확인 전까지 현금 보유 비중을 유지하며 선별적 접근"
+  },
+  "schedule": [],
+  "weekly": {
+    "title": "최근 7일간 대외 규제 및 금리 경계감 지속",
+    "summary": "확보된 기간 동안 대외 AI 규제 리스크와 연준의 금리 인상 경계감이 맞물려 지수가 등락을 거듭했습니다.",
+    "themes": [
+      "대외 AI 규제 및 투자 심리 위축",
+      "미 연준 금리 경계감과 환율 변동성",
+      "반도체 대형주 수급 이탈"
+    ]
+  },
+  "monthly": {
+    "title": "최근 30일간 AI 호황과 규제 리스크의 공존",
+    "summary": "데이터 축적 중인 기간 동안 반도체 수출 호조와 정부의 AI 인프라 투자 정책에도 불구하고, 대외 통상 압박과 AI 수익성 우려가 지수의 상단을 제한했습니다.",
+    "watch": [
+      "반도체 수출 실적 및 실물경제 전이 여부",
+      "미국 대중국 반도체 수출 통제 및 통상 압박",
+      "국내 금리 및 가계부채 리스크"
+    ]
+  },
+  "risks": [
+    "FOMC 회의에서 예상보다 매파적인 금리 결정이 내려질 경우",
+    "글로벌 AI 섹터의 추가적인 투매 및 대외 규제 강화",
+    "외국인 순매도 규모 확대에 따른 환율 상승 압력 가중"
+  ],
+  "metrics": [
+    {
+      "label": "공포·탐욕",
+      "value": "31 · 공포",
+      "change": "-0",
+      "tone": "negative",
+      "source": "CNN",
+      "as_of": "2026-12-09T16:34:52.115080+09:00"
+    },
+    {
+      "label": "VIX",
+      "value": "21.83",
+      "change": "-6.15%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-09T06:15:01+09:00"
+    },
+    {
+      "label": "S&P 500",
+      "value": "7,257.08",
+      "change": "+0.48%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-09T06:27:48+09:00"
+    },
+    {
+      "label": "NASDAQ",
+      "value": "24,026.10",
+      "change": "+0.84%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-09T07:15:59+09:00"
+    },
+    {
+      "label": "KOSPI",
+      "value": "5,260.88",
+      "change": "-1.27%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-09T15:32:50+09:00"
+    },
+    {
+      "label": "KOSDAQ",
+      "value": "724.63",
+      "change": "-0.67%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-09T15:33:00+09:00"
+    },
+    {
+      "label": "미 10년물",
+      "value": "5.00%",
+      "change": "-0.00%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-09T04:59:55+09:00"
+    },
+    {
+      "label": "달러인덱스",
+      "value": "104.82",
+      "change": "+0.08%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-09T16:24:49+09:00"
+    },
+    {
+      "label": "원/달러",
+      "value": "1,320.5원",
+      "change": "+0.67%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-09T16:34:49+09:00"
+    },
+    {
+      "label": "WTI",
+      "value": "$82.46",
+      "change": "+0.21%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-09T16:24:47+09:00"
+    }
+  ]
+}
