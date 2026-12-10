@@ -1,0 +1,218 @@
+{
+  "meta": {
+    "mode": "live",
+    "generated_at": "2026-12-10T20:11:11.119474+09:00",
+    "article_count": 70,
+    "model": "gemini-3.5-flash-lite",
+    "message": "실제 뉴스와 Gemini 분석이 연결되었습니다.",
+    "collection_warnings": [],
+    "error": ""
+  },
+  "headline": "연준 0.25%p 금리 인상 속 코스피 조정 국면 경계",
+  "deck": "미 연준이 FOMC에서 기준금리를 0.25%포인트 인상하고 추가 인상을 시사하면서 국내 증시는 조정 국면을 맞이하고 있습니다. 대통령은 증시 하락에 대해 저평가 원인을 제거해 정상화하겠다고 밝혔습니다.",
+  "highlight": "연준이 FOMC에서 기준금리를 0.25%포인트 인상",
+  "change_from_yesterday": "코스피는 전일 대비 -1.27% 하락한 5,260.88, 코스닥은 -0.67% 내린 724.63을 기록했습니다.",
+  "stories": [
+    {
+      "category": "금리·채권",
+      "impact": "높음",
+      "title": "미 연준 0.25%p 금리 인상 단행 및 추가 인상 시사",
+      "summary": "미 연방준비제도는 연방공개시장위원회(FOMC)를 열고 기준금리를 기존 연 3.75~4.00%에서 4.00~4.25%로 0.25%포인트 인상했으며 2027년 추가 인상을 시사했습니다.",
+      "why": "글로벌 유동성 긴축 기조가 강화되면서 위험자산 선호 심리가 위축되고 자금조달 비용 부담이 커졌기 때문입니다.",
+      "korea": "금리 상승 압력과 달러 강세는 외국인 수급 이탈 및 원/달러 환율 상승 압력으로 작용하여 지수에 부담을 줍니다.",
+      "investor_view": "금리 인상 상단의 불확실성이 해소되는지 확인하고 대출금리 및 회사채 조달 환경 변화를 점검해야 합니다.",
+      "sources": [
+        {
+          "id": 34,
+          "publisher": "THE-TODAY",
+          "title": "[NZSI INDEX] 2026년 12월9일… 코스피 5,260선 하락, 미국 증시 혼조세, ...",
+          "url": "https://www.the-today.com/news/articleView.html?idxno=94906",
+          "published_at": "2026-12-10T19:58:00+09:00"
+        },
+        {
+          "id": 35,
+          "publisher": "이데일리",
+          "title": "[마켓인]금리 인상 끝난다는데…회사채 시장 낙관론의 불안한 전제",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04523126645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "published_at": "2026-12-10T19:58:00+09:00"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "category": "산업",
+      "impact": "보통",
+      "title": "이재명 대통령 \"주식시장 조정 국면…저평가 원인 제거해 정상화할 것\"",
+      "summary": "이재명 대통령은 최근 증시 출렁임과 조정 국면에 대해 산이 높으면 골이 깊다고 진단하며, 시장의 저평가 원인을 제거하여 증시를 정상화하겠다고 밝혔습니다.",
+      "why": "최근 대외 노이즈와 금리 경계감으로 증시 변동성이 확대된 상황에서 정부 차원의 시장 안정화 의지를 표명했기 때문입니다.",
+      "korea": "정부의 정책적 지원과 제도 개선 노력이 단기 투자 심리 방어에 어떤 영향을 미치는지 주시할 필요가 있습니다.",
+      "investor_view": "정책 모멘텀이 기대되는 업종과 펀더멘털이 견조한 실적주 중심으로 선별적 접근이 필요합니다.",
+      "sources": [
+        {
+          "id": 5,
+          "publisher": "BIZ",
+          "title": "李대통령, 증시 질문에 “가슴 콱 막힌다…산 높으면 골 깊어 조정 국면...",
+          "url": "https://biz.heraldcorp.com/article/10966095?ref=naver",
+          "published_at": "2026-12-10T20:06:00+09:00"
+        },
+        {
+          "id": 11,
+          "publisher": "뉴시스",
+          "title": "이 대통령 \"주식시장 조정 국면…저평가 원인 제거하면 정상화될 것\"",
+          "url": "https://www.newsis.com/view/NISX20261210_0003904466",
+          "published_at": "2026-12-10T20:05:00+09:00"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "category": "AI·반도체",
+      "impact": "보통",
+      "title": "SK하이닉스, 말레이시아에 범용 메모리 후공정 공장 신설",
+      "summary": "SK하이닉스가 중국에 집중된 생산망을 분산하고 공급망 다변화를 위해 말레이시아에 범용 메모리 반도체 후공정 공장을 신설하기로 했습니다.",
+      "why": "글로벌 지정학적 리스크와 공급망 재편 요구에 대응하기 위한 전략적 조치이기 때문입니다.",
+      "korea": "반도체 공급망 다변화는 관련 소부장 기업 및 글로벌 생산 거점 다변화 수혜 업종에 영향을 미칩니다.",
+      "investor_view": "해외 생산 기지 다변화에 따른 비용 구조 변화와 수급 영향을 점검해야 합니다.",
+      "sources": [
+        {
+          "id": 19,
+          "publisher": "NOCUTNEWS",
+          "title": "SK하이닉스, 말레이시아에 범용 메모리 후공정 공장 신설",
+          "url": "https://www.nocutnews.co.kr/news/6620344?utm_source=naver&utm_medium=article&utm_campaign=20261210200217",
+          "published_at": "2026-12-10T20:03:00+09:00"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "overnight_summary": "뉴욕증시는 미 연준의 0.25%포인트 기준금리 인상과 추가 인상 시사의 여파로 혼조세 및 금리 경계감이 지속되었습니다.",
+  "overnight_facts": [
+    {
+      "label": "S&P 500",
+      "value": "7,258.07 (+0.01%)"
+    },
+    {
+      "label": "NASDAQ",
+      "value": "24,063.38 (+0.16%)"
+    },
+    {
+      "label": "미 10년물 국채금리",
+      "value": "4.94% (-1.34%)"
+    }
+  ],
+  "stance": {
+    "title": "금리 인상 경계와 대외 변동성 속 보수적 리스크 관리",
+    "summary": "연준의 금리 인상과 매파적 기조가 확인된 만큼, 환율과 금리 안정이 가시화될 때까지 리스크를 관리해야 합니다.",
+    "attitude": "보수적",
+    "interest": "실적 장세 방어력 및 환율 움직임",
+    "caution": "금리 상승에 따른 조달 비용 증가 및 외국인 수급 이탈",
+    "execution": "변동성 구간에서 펀더멘털이 검증된 종목 중심의 선별 대응"
+  },
+  "schedule": [],
+  "weekly": {
+    "title": "금리 인상 경계와 대외 노이즈가 겹친 한 주",
+    "summary": "최근 7일간 데이터 기준, 미 연준의 금리 인상과 대외 AI 및 규제 노이즈가 국내 증시의 상단을 제한하는 조정 국면이 전개되었습니다.",
+    "themes": [
+      "미 연준 금리 인상",
+      "증시 조정 및 변동성",
+      "공급망 다변화",
+      "정부 정책 안정화 의지"
+    ]
+  },
+  "monthly": {
+    "title": "대외 통상 압박과 유동성 긴축 기조의 공존",
+    "summary": "데이터 축적 중인 최근 30일간, 국내 증시는 고금리 장기화 우려와 대외 반도체 규제 리스크 속에서 급등락을 반복하는 양상을 보였습니다.",
+    "watch": [
+      "미 연준 추가 금리 인상 여부",
+      "원/달러 환율 및 외국인 수급",
+      "반도체 수출 및 실적 모멘텀",
+      "대내외 규제 및 통상 정책"
+    ]
+  },
+  "risks": [
+    "미 연준의 추가 금리 인상 속도가 예상보다 빨라질 경우",
+    "환율 상승과 외국인 순매도 전환이 동시에 심화될 경우"
+  ],
+  "metrics": [
+    {
+      "label": "공포·탐욕",
+      "value": "29 · 공포",
+      "change": "+0",
+      "tone": "negative",
+      "source": "CNN",
+      "as_of": "2026-12-10T20:11:11.290594+09:00"
+    },
+    {
+      "label": "VIX",
+      "value": "21.49",
+      "change": "+3.67%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-10T19:56:01+09:00"
+    },
+    {
+      "label": "S&P 500",
+      "value": "7,258.07",
+      "change": "+0.01%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-10T06:52:42+09:00"
+    },
+    {
+      "label": "NASDAQ",
+      "value": "24,063.38",
+      "change": "+0.16%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-10T07:15:59+09:00"
+    },
+    {
+      "label": "KOSPI",
+      "value": "5,351.09",
+      "change": "+1.71%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-10T15:32:50+09:00"
+    },
+    {
+      "label": "KOSDAQ",
+      "value": "733.78",
+      "change": "+1.26%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-10T15:32:40+09:00"
+    },
+    {
+      "label": "미 10년물",
+      "value": "4.94%",
+      "change": "-1.34%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-10T04:59:55+09:00"
+    },
+    {
+      "label": "달러인덱스",
+      "value": "104.76",
+      "change": "+0.11%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-10T20:01:09+09:00"
+    },
+    {
+      "label": "원/달러",
+      "value": "1,321.4원",
+      "change": "+0.31%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-10T20:11:04+09:00"
+    },
+    {
+      "label": "WTI",
+      "value": "$82.13",
+      "change": "+0.15%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-10T20:01:07+09:00"
+    }
+  ]
+}
