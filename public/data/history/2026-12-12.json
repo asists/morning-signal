@@ -1,0 +1,194 @@
+{
+  "meta": {
+    "mode": "news-only",
+    "generated_at": "2026-12-12T21:15:11.711090+09:00",
+    "article_count": 70,
+    "model": "gemini-3.5-flash-lite",
+    "message": "실제 뉴스는 연결됐지만 AI 분석은 기본 요약으로 표시됩니다.",
+    "collection_warnings": [],
+    "error": "Gemini 분석 실패: HTTP 503 · UNAVAILABLE"
+  },
+  "headline": "실제 뉴스 수집, AI 분석 대기",
+  "deck": "최신 뉴스는 수집했지만 Gemini 분석에 실패해 기본 요약으로 표시합니다. 다음 자동 실행에서 다시 분석합니다.",
+  "highlight": "기본 요약으로 표시합니다",
+  "change_from_yesterday": "AI 분석이 복구되면 이전 브리핑과의 변화가 다시 표시됩니다.",
+  "stories": [
+    {
+      "category": "AI·반도체",
+      "impact": "보통",
+      "title": "[AI 나이트브리핑] 공화 14명 이탈…‘AI 칩 통제 3법’ 발목",
+      "summary": "모두 첨단 AI 칩과 반도체 제조 장비, 클라우드를 통한 원격 컴퓨팅 접근이 중국으로 흘러가는 것을 막는... 글로벌 반도체 공급망과 AI 클라우드 기업들은 연말과 연초 사업 계획에 새 변수를 안게 됐다.반도체 수출...",
+      "why": "시장 가격과 수급이 이 뉴스에 실제로 반응하는지 확인할 필요가 있습니다.",
+      "korea": "환율과 외국인 수급, 관련 업종의 상대 강도를 함께 확인하세요.",
+      "investor_view": "단일 기사만 보고 추격하지 말고 거래량과 후속 보도를 확인하는 편이 좋습니다.",
+      "sources": [
+        {
+          "id": 1,
+          "publisher": "COINREADERS",
+          "title": "[AI 나이트브리핑] 공화 14명 이탈…‘AI 칩 통제 3법’ 발목",
+          "url": "http://coinreaders.com/278260",
+          "published_at": "2026-12-12T21:14:00+09:00"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "category": "환율·수급",
+      "impact": "보통",
+      "title": "미 무역대표, 한국 자동차 기업 정조준…“중국 부품 세탁”",
+      "summary": "[제이미슨 그리어/미 무역대표부 대표/지난 10월 : \"외국의 불공정한 무역 관행과 환율 문제 등으로 미국은 다른 나라들이 상품을 쏟아내는 시장이자 세계의 최종 소비처가 됐습니다.\"] 앞서 미 무역대표부는 한국에 대해...",
+      "why": "시장 가격과 수급이 이 뉴스에 실제로 반응하는지 확인할 필요가 있습니다.",
+      "korea": "환율과 외국인 수급, 관련 업종의 상대 강도를 함께 확인하세요.",
+      "investor_view": "단일 기사만 보고 추격하지 말고 거래량과 후속 보도를 확인하는 편이 좋습니다.",
+      "sources": [
+        {
+          "id": 4,
+          "publisher": "KBS",
+          "title": "미 무역대표, 한국 자동차 기업 정조준…“중국 부품 세탁”",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737149&ref=A",
+          "published_at": "2026-12-12T21:07:00+09:00"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "category": "산업",
+      "impact": "보통",
+      "title": "기아·삼성전자·LG전자·포스코, 멕시코 생산기지 새 관세 변수",
+      "summary": "USTR은 수출기업에 대한 세제 혜택과 수입 원재료 관세 감면, 노동권 보호 미흡, 비시장경제국으로부터의 수입 및 투자 등을 문제 삼았다. 주요 산업으로는 자동차·정보통신·전기·금속·보건 분야를 명시했다....",
+      "why": "시장 가격과 수급이 이 뉴스에 실제로 반응하는지 확인할 필요가 있습니다.",
+      "korea": "환율과 외국인 수급, 관련 업종의 상대 강도를 함께 확인하세요.",
+      "investor_view": "단일 기사만 보고 추격하지 말고 거래량과 후속 보도를 확인하는 편이 좋습니다.",
+      "sources": [
+        {
+          "id": 5,
+          "publisher": "SATECONOMY",
+          "title": "기아·삼성전자·LG전자·포스코, 멕시코 생산기지 새 관세 변수",
+          "url": "http://sateconomy.co.kr/news/view/1065614536546277",
+          "published_at": "2026-12-12T21:06:00+09:00"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "overnight_summary": "수집 시점 기준으로 가장 최근의 주요 이슈를 우선 배치했습니다.",
+  "overnight_facts": [
+    {
+      "label": "수집 기사",
+      "value": "70건"
+    },
+    {
+      "label": "분석 상태",
+      "value": "기본 요약"
+    },
+    {
+      "label": "다음 갱신",
+      "value": "내일 08:00"
+    }
+  ],
+  "stance": {
+    "title": "확인 우선",
+    "summary": "AI 분석이 일시적으로 불안정하므로 원문과 가격 반응을 우선 확인하세요.",
+    "attitude": "추격보다 사실 확인",
+    "interest": "반복 보도가 늘어난 이슈",
+    "caution": "단일 기사 기반 테마",
+    "execution": "외국인 수급과 거래량이 뉴스 방향과 일치하는지 확인하세요."
+  },
+  "schedule": [],
+  "weekly": {
+    "title": "이번 주 흐름",
+    "summary": "정상 분석 데이터가 누적되면 주간 흐름을 제공합니다.",
+    "themes": []
+  },
+  "monthly": {
+    "title": "이번 달 흐름",
+    "summary": "정상 분석 데이터가 누적되면 월간 구조 변화를 제공합니다.",
+    "watch": []
+  },
+  "risks": [
+    "Gemini 분석이 일시적으로 실패했습니다.",
+    "뉴스와 실제 시장 반응이 다를 수 있습니다."
+  ],
+  "metrics": [
+    {
+      "label": "공포·탐욕",
+      "value": "24 · 극단적 공포",
+      "change": "+0",
+      "tone": "negative",
+      "source": "CNN",
+      "as_of": "2026-12-12T21:15:11.931567+09:00"
+    },
+    {
+      "label": "VIX",
+      "value": "23.25",
+      "change": "-11.36%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-12T06:15:01+09:00"
+    },
+    {
+      "label": "S&P 500",
+      "value": "7,066.17",
+      "change": "+0.28%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-12T06:39:52+09:00"
+    },
+    {
+      "label": "NASDAQ",
+      "value": "23,587.96",
+      "change": "+1.09%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-12T07:15:59+09:00"
+    },
+    {
+      "label": "KOSPI",
+      "value": "5,064.32",
+      "change": "-5.36%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-11T20:05:40+09:00"
+    },
+    {
+      "label": "KOSDAQ",
+      "value": "707.88",
+      "change": "-3.53%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-11T20:05:40+09:00"
+    },
+    {
+      "label": "미 10년물",
+      "value": "4.88%",
+      "change": "-0.93%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-12T04:59:55+09:00"
+    },
+    {
+      "label": "달러인덱스",
+      "value": "105.49",
+      "change": "-0.17%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-12T06:59:59+09:00"
+    },
+    {
+      "label": "원/달러",
+      "value": "1,323.7원",
+      "change": "-0.17%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-12T12:30:51+09:00"
+    },
+    {
+      "label": "WTI",
+      "value": "$77.20",
+      "change": "-5.75%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-12T06:59:58+09:00"
+    }
+  ]
+}
