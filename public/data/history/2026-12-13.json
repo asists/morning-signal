@@ -1,0 +1,194 @@
+{
+  "meta": {
+    "mode": "news-only",
+    "generated_at": "2026-12-13T18:56:43.810362+09:00",
+    "article_count": 70,
+    "model": "gemini-3.5-flash-lite",
+    "message": "실제 뉴스는 연결됐지만 AI 분석은 기본 요약으로 표시됩니다.",
+    "collection_warnings": [],
+    "error": "Gemini 분석 실패: HTTP 503 · UNAVAILABLE"
+  },
+  "headline": "실제 뉴스 수집, AI 분석 대기",
+  "deck": "최신 뉴스는 수집했지만 Gemini 분석에 실패해 기본 요약으로 표시합니다. 다음 자동 실행에서 다시 분석합니다.",
+  "highlight": "기본 요약으로 표시합니다",
+  "change_from_yesterday": "AI 분석이 복구되면 이전 브리핑과의 변화가 다시 표시됩니다.",
+  "stories": [
+    {
+      "category": "증시",
+      "impact": "보통",
+      "title": "[기자메모] 롤러코스터 증시",
+      "summary": "코스피가 가파른 상승세를 이어가면서 주식투자로 상당한 수익을 거뒀다는 이야기가 주변에서 심심찮게... 지난 1월 2일 4천309.63으로 출발한 코스피는 6월 1일 8천788.38까지 치솟았고, 같은 달 22일에는 9천114.55로 사상...",
+      "why": "시장 가격과 수급이 이 뉴스에 실제로 반응하는지 확인할 필요가 있습니다.",
+      "korea": "환율과 외국인 수급, 관련 업종의 상대 강도를 함께 확인하세요.",
+      "investor_view": "단일 기사만 보고 추격하지 말고 거래량과 후속 보도를 확인하는 편이 좋습니다.",
+      "sources": [
+        {
+          "id": 1,
+          "publisher": "JOONGBOO",
+          "title": "[기자메모] 롤러코스터 증시",
+          "url": "https://www.joongboo.com/news/articleView.html?idxno=363745164",
+          "published_at": "2026-12-13T18:56:00+09:00"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "category": "AI·반도체",
+      "impact": "보통",
+      "title": "\"기업 투자 늘리고 청년 일자리 육성… 산업생태계 만들 것\"[로컬 포커스...",
+      "summary": "이를 구미의 반도체·전자산업, 포항의 이차전지·첨단소재산업, 안동의 바이오산업과 연계해 수출기업의 물류 경쟁력을 높일 계획이다. 또 신공항과 영일만항을 양대 축으로 하는'투 포트(Two-Port) 글로벌 경제권'을 구축...",
+      "why": "시장 가격과 수급이 이 뉴스에 실제로 반응하는지 확인할 필요가 있습니다.",
+      "korea": "환율과 외국인 수급, 관련 업종의 상대 강도를 함께 확인하세요.",
+      "investor_view": "단일 기사만 보고 추격하지 말고 거래량과 후속 보도를 확인하는 편이 좋습니다.",
+      "sources": [
+        {
+          "id": 2,
+          "publisher": "파이낸셜뉴스",
+          "title": "\"기업 투자 늘리고 청년 일자리 육성… 산업생태계 만들 것\"[로컬 포커스...",
+          "url": "https://www.fnnews.com/news/202612131853309621",
+          "published_at": "2026-12-13T18:54:00+09:00"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "category": "AI·반도체",
+      "impact": "보통",
+      "title": "전남광주 기본사회, 도농 생활격차 해소가 관건",
+      "summary": "전남광주의 주력산업인 인공지능(AI)을 기본사회 정책에 접목하는 방안도 담겼다. AI를 활용한 독거노인 안부 확인과 이상징후 감지, 원격 건강관리, 농어촌 소규모 학교의 맞춤형 학습지원, 교통수단 배차 효율화 등을...",
+      "why": "시장 가격과 수급이 이 뉴스에 실제로 반응하는지 확인할 필요가 있습니다.",
+      "korea": "환율과 외국인 수급, 관련 업종의 상대 강도를 함께 확인하세요.",
+      "investor_view": "단일 기사만 보고 추격하지 말고 거래량과 후속 보도를 확인하는 편이 좋습니다.",
+      "sources": [
+        {
+          "id": 3,
+          "publisher": "KWANGJU",
+          "title": "전남광주 기본사회, 도농 생활격차 해소가 관건",
+          "url": "http://www.kwangju.co.kr/article.php?aid=1797155400806273277",
+          "published_at": "2026-12-13T18:54:00+09:00"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "overnight_summary": "수집 시점 기준으로 가장 최근의 주요 이슈를 우선 배치했습니다.",
+  "overnight_facts": [
+    {
+      "label": "수집 기사",
+      "value": "70건"
+    },
+    {
+      "label": "분석 상태",
+      "value": "기본 요약"
+    },
+    {
+      "label": "다음 갱신",
+      "value": "내일 08:00"
+    }
+  ],
+  "stance": {
+    "title": "확인 우선",
+    "summary": "AI 분석이 일시적으로 불안정하므로 원문과 가격 반응을 우선 확인하세요.",
+    "attitude": "추격보다 사실 확인",
+    "interest": "반복 보도가 늘어난 이슈",
+    "caution": "단일 기사 기반 테마",
+    "execution": "외국인 수급과 거래량이 뉴스 방향과 일치하는지 확인하세요."
+  },
+  "schedule": [],
+  "weekly": {
+    "title": "이번 주 흐름",
+    "summary": "정상 분석 데이터가 누적되면 주간 흐름을 제공합니다.",
+    "themes": []
+  },
+  "monthly": {
+    "title": "이번 달 흐름",
+    "summary": "정상 분석 데이터가 누적되면 월간 구조 변화를 제공합니다.",
+    "watch": []
+  },
+  "risks": [
+    "Gemini 분석이 일시적으로 실패했습니다.",
+    "뉴스와 실제 시장 반응이 다를 수 있습니다."
+  ],
+  "metrics": [
+    {
+      "label": "공포·탐욕",
+      "value": "24 · 극단적 공포",
+      "change": "+0",
+      "tone": "negative",
+      "source": "CNN",
+      "as_of": "2026-12-13T18:56:43.991648+09:00"
+    },
+    {
+      "label": "VIX",
+      "value": "23.25",
+      "change": "-11.36%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-12T06:15:01+09:00"
+    },
+    {
+      "label": "S&P 500",
+      "value": "7,066.17",
+      "change": "+0.28%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-12T06:39:52+09:00"
+    },
+    {
+      "label": "NASDAQ",
+      "value": "23,587.96",
+      "change": "+1.09%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-12T07:15:59+09:00"
+    },
+    {
+      "label": "KOSPI",
+      "value": "5,064.32",
+      "change": "-5.36%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-11T20:05:40+09:00"
+    },
+    {
+      "label": "KOSDAQ",
+      "value": "707.88",
+      "change": "-3.53%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-11T20:05:40+09:00"
+    },
+    {
+      "label": "미 10년물",
+      "value": "4.88%",
+      "change": "-0.93%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-12T04:59:55+09:00"
+    },
+    {
+      "label": "달러인덱스",
+      "value": "105.49",
+      "change": "-0.17%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-12T06:59:59+09:00"
+    },
+    {
+      "label": "원/달러",
+      "value": "1,323.7원",
+      "change": "-0.17%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-13T12:30:35+09:00"
+    },
+    {
+      "label": "WTI",
+      "value": "$77.20",
+      "change": "-5.75%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-12T06:59:58+09:00"
+    }
+  ]
+}
