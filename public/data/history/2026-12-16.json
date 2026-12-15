@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "mode": "live",
+    "generated_at": "2026-12-16T01:36:36.636652+09:00",
+    "article_count": 70,
+    "model": "gemini-3.5-flash-lite",
+    "message": "실제 뉴스와 Gemini 분석이 연결되었습니다.",
+    "collection_warnings": [],
+    "error": ""
+  },
+  "headline": "코스피 5000선 공방 속 대외 AI 노이즈와 고금리 경계",
+  "deck": "뉴욕증시 기술주 약세와 연준의 긴축 우려가 겹치며 국내 증시가 변동성을 보이고 있습니다. 반도체 대형주 중심의 수급 이탈 여부를 주시해야 합니다.",
+  "highlight": "코스피 5000선 공방 속 대외 AI 노이즈와 고금리 경계",
+  "change_from_yesterday": "전 거래일 대비 코스피는 -2.36% 내린 5,010.04, 코스닥은 +0.86% 오른 740.52를 기록했으며, 원/달러 환율은 1,340.6원으로 상승했습니다.",
+  "stories": [
+    {
+      "category": "금리·채권",
+      "impact": "높음",
+      "title": "미국 연준 25bp 금리 인상 및 긴축 장기화 전망",
+      "summary": "연방준비제도가 기준금리를 25bp 인상해 4~4.25%로 정하고 2027년말 중간값 전망을 높인 가운데, 비트코인 등 위험자산에서 자금이 사흘 연속 유출되며 긴축 부담이 이어지고 있습니다.",
+      "why": "금리 인상과 고금리 장기화 기조는 글로벌 유동성을 위축시키고 달러 강세를 유발해 신흥국 증시의 수급 부담을 키웁니다.",
+      "korea": "달러·원 환율이 1,340원대 위로 올라서며 외국인 투자자의 환차손 우려와 함께 원화 자산 매도 압력으로 작용할 수 있습니다.",
+      "investor_view": "외국인 순매도 지속 여부와 환율 변동성을 확인하고 방어주 위주로 대응해야 합니다.",
+      "sources": [
+        {
+          "id": 3,
+          "publisher": "WIKITREE",
+          "title": "비트코인 ETF, 하루 2억 9,300만 달러 빠졌다…사흘 연속 유출로 순유입...",
+          "url": "https://www.wikitree.co.kr/articles/1183572",
+          "published_at": "2026-12-16T01:30:00+09:00"
+        },
+        {
+          "id": 25,
+          "publisher": "EINFOMAX",
+          "title": "美 11월 PPI, 에너지 급락에 전달비 0.1%↓…전망치는 상회(종합)",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449744",
+          "published_at": "2026-12-16T00:58:00+09:00"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "category": "AI·반도체",
+      "impact": "높음",
+      "title": "미국 기술주 약세 및 AI 투자 불확실성 속 증시 변동성",
+      "summary": "뉴욕증시에서 나스닥과 필라델피아 반도체지수가 하락한 가운데, AI 수익성과 투자 불확실성이 국내 반도체 대형주에 하방 압력을 가하고 있습니다.",
+      "why": "글로벌 AI 생태계의 밸류에이션 부담과 규제 노이즈가 국내 IT 및 반도체 수출 기업의 투자 심리를 냉각시키고 있습니다.",
+      "korea": "삼성전자와 SK하이닉스 등 국내 반도체 대형주를 중심으로 외국인 매물이 출회되며 코스피 5000선 공방이 치열해졌습니다.",
+      "investor_view": "AI 가속기 및 서버용 기판 등 하이엔드 실적이 가시화되는 개별 종목 중심으로 선별 접근이 필요합니다.",
+      "sources": [
+        {
+          "id": 5,
+          "publisher": "ISSUENBIZ",
+          "title": "[뉴스이슈&비즈] 외국인 '팔자'에 한때 5,000선 붕괴… 삼전닉스 등 대형...",
+          "url": "http://www.issuenbiz.com/news/articleView.html?idxno=82680",
+          "published_at": "2026-12-16T01:30:00+09:00"
+        },
+        {
+          "id": 14,
+          "publisher": "VEGANNEWS",
+          "title": "[종목 브리핑] LG이노텍, FC-BGA 국내 증설에 1조492억원",
+          "url": "https://www.vegannews.co.kr/news/article.html?no=423053",
+          "published_at": "2026-12-16T01:16:00+09:00"
+        },
+        {
+          "id": 39,
+          "publisher": "KMIB",
+          "title": "20조원 ‘하이닉스 방파제’ 소진… ‘코스피 5000’ 살얼음판",
+          "url": "https://www.kmib.co.kr/article/20261215501983",
+          "published_at": "2026-12-16T00:53:00+09:00"
+        }
+      ],
+      "source_count": 3
+    },
+    {
+      "category": "산업",
+      "impact": "보통",
+      "title": "미국 대미 투자 요구 및 G20 통상 마찰 심화",
+      "summary": "미국을 방문한 산업통상부 장관이 대미 투자 프로젝트와 관련한 추가 투자 요구 및 타당성 논의에 착수한 가운데, G20 회의에서는 관세와 신산업 규제를 둘러싼 마찰이 부각되었습니다.",
+      "why": "보호무역주의와 통상 압박은 수출 주도형 한국 경제의 대외 불확실성을 높이는 핵심 요인입니다.",
+      "korea": "자동차, 원전, 배터리 등 대미 수출 및 현지 투자를 진행 중인 주요 제조업의 비용 부담이 커질 수 있습니다.",
+      "investor_view": "관세 정책 변화와 통상 협상 일정을 모니터링하며 관련 업종의 리스크를 관리해야 합니다.",
+      "sources": [
+        {
+          "id": 9,
+          "publisher": "IMNEWS",
+          "title": "갈등·분열 그대로 생중계‥흔들리는 G20",
+          "url": "https://imnews.imbc.com/replay/2026/nw2500/article/10000836_36989.html",
+          "published_at": "2026-12-16T01:20:00+09:00"
+        },
+        {
+          "id": 15,
+          "publisher": "NEWS1",
+          "title": "'방미' 김정관 \"美 76억달러 타당성 논의할 것\"…알래스카도 협의(종합...",
+          "url": "https://www.news1.kr/world/usa-canada/6388085",
+          "published_at": "2026-12-16T01:15:00+09:00"
+        },
+        {
+          "id": 31,
+          "publisher": "뉴시스",
+          "title": "방미 김정관 \"76억달러 추가 투자금 요구, 타당성 논의할것\"",
+          "url": "https://www.newsis.com/view/NISX20261216_0003910468",
+          "published_at": "2026-12-16T00:56:00+09:00"
+        }
+      ],
+      "source_count": 3
+    }
+  ],
+  "overnight_summary": "뉴욕증시는 미 연준의 금리 인상과 긴축 장기화 우려, AI 관련 투자의 불확실성이 겹치면서 나스닥과 필라델피아 반도체지수가 하락 마감했습니다. 국채금리와 달러화는 변동성을 보였고 위험자산 선호 심리는 위축되었습니다.",
+  "overnight_facts": [
+    {
+      "label": "S&P 500",
+      "value": "6,959.27 (-0.36%)"
+    },
+    {
+      "label": "NASDAQ",
+      "value": "23,366.66 (+0.25%)"
+    },
+    {
+      "label": "미 10년물 국채금리",
+      "value": "4.85% (-0.12%)"
+    },
+    {
+      "label": "원/달러 환율",
+      "value": "1,340.6원 (+1.31%)"
+    }
+  ],
+  "stance": {
+    "title": "대외 긴축 우려와 환율 상승 속 보수적 리스크 관리",
+    "summary": "미 연준의 금리 인상과 환율 상승 압력이 동시에 작용하고 있으므로, 적극적인 매수보다는 수급 방어력과 실적 가시성을 확인하는 보수적 접근이 유리합니다.",
+    "attitude": "보수적 대응",
+    "interest": "외국인 수급 동향 및 환율 추이",
+    "caution": "대외 AI 노이즈 및 추가 금리 인상 경계",
+    "execution": "반도체 대형주 추세 이탈 여부 점검 및 방어적 업종 선별"
+  },
+  "schedule": [],
+  "weekly": {
+    "title": "최근 7일 글로벌 금리 인상 및 AI 규제 노이즈 심화",
+    "summary": "확보된 최근 기간 동안 미 연준의 금리 인상과 AI 투자 회의론이 겹치며 국내 증시는 5000선 공방과 변동성 장세를 지속하고 있습니다.",
+    "themes": [
+      "미 연준 금리 인상 및 긴축 장기화",
+      "AI 수익성 우려 및 기술주 조정",
+      "환율 상승 및 외국인 수급 이탈"
+    ]
+  },
+  "monthly": {
+    "title": "최근 30일 데이터 축적 및 대외 통상·금리 변동성 대응",
+    "summary": "최근 한 달간 데이터 축적 결과, 대미 통상 압박과 AI 규제 리스크가 반복되며 국내 증시의 상단이 제한되는 흐름을 보이고 있습니다.",
+    "watch": [
+      "미국 대중국 반도체 통제 및 추가 관세 조치",
+      "국내 반도체 수출 실적 및 재고 추이",
+      "원/달러 환율 1350원선 돌파 여부"
+    ]
+  },
+  "risks": [
+    "미 연준의 예상보다 빠른 추가 금리 인상 시그널",
+    "미국의 대중국 및 대한국 고강도 무역 통상 압박 현실화",
+    "AI 섹터 전반의 밸류에이션 붕괴 및 외국인 자금의 급격한 이탈"
+  ],
+  "metrics": [
+    {
+      "label": "공포·탐욕",
+      "value": "23 · 극단적 공포",
+      "change": "-1",
+      "tone": "negative",
+      "source": "CNN",
+      "as_of": "2026-12-16T01:36:36.702745+09:00"
+    },
+    {
+      "label": "VIX",
+      "value": "24.58",
+      "change": "-0.12%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-16T01:21:31+09:00"
+    },
+    {
+      "label": "S&P 500",
+      "value": "6,959.27",
+      "change": "-0.36%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-16T01:36:36+09:00"
+    },
+    {
+      "label": "NASDAQ",
+      "value": "23,366.66",
+      "change": "+0.25%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-16T01:36:31+09:00"
+    },
+    {
+      "label": "KOSPI",
+      "value": "5,010.04",
+      "change": "-2.36%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-15T20:05:40+09:00"
+    },
+    {
+      "label": "KOSDAQ",
+      "value": "740.52",
+      "change": "+0.86%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-15T20:05:40+09:00"
+    },
+    {
+      "label": "미 10년물",
+      "value": "4.85%",
+      "change": "-0.12%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-16T01:21:34+09:00"
+    },
+    {
+      "label": "달러인덱스",
+      "value": "105.87",
+      "change": "-0.05%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-16T01:26:34+09:00"
+    },
+    {
+      "label": "원/달러",
+      "value": "1,340.6원",
+      "change": "+1.31%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-16T01:36:29+09:00"
+    },
+    {
+      "label": "WTI",
+      "value": "$75.66",
+      "change": "-2.40%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-16T01:26:35+09:00"
+    }
+  ]
+}
