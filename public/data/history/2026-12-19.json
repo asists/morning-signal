@@ -1,0 +1,263 @@
+{
+  "meta": {
+    "mode": "live",
+    "generated_at": "2026-12-19T10:57:46.362484+09:00",
+    "article_count": 70,
+    "model": "gemini-3.5-flash-lite",
+    "message": "실제 뉴스와 Gemini 분석이 연결되었습니다.",
+    "collection_warnings": [],
+    "error": ""
+  },
+  "headline": "뉴욕증시 기술주 상승과 AI 인프라 확산 속 국내 증시 점검",
+  "deck": "미국 뉴욕증시가 반도체주 경계감 속에서도 기술주 매수세에 힘입어 사흘째 상승했습니다. AI 데이터센터 투자 열풍으로 메모리 가격이 급등하면서 모바일 칩과 세트 업종의 셈법이 복잡해지고 있습니다.",
+  "highlight": "AI 데이터센터 투자 열풍으로 메모리 가격이 급등하면서 모바일 칩과 세트 업종의 셈법이 복잡해지고 있습니다.",
+  "change_from_yesterday": "전 거래일 대비 코스피는 -0.06% 내린 5,150.48, 코스닥은 +0.47% 오른 746.92를 기록했으며, 원/달러 환율은 1,344.0원으로 상승했습니다.",
+  "stories": [
+    {
+      "category": "AI·반도체",
+      "impact": "높음",
+      "title": "AI 데이터센터 메모리 가격 급등의 역풍…퀄컴 글로벌 인력 감축 공식화",
+      "summary": "AI 인프라 투자 열풍으로 메모리 반도체 가격이 급등하면서 모바일 칩 강자인 퀄컴이 글로벌 인력 감축을 공식화했습니다. 메모리 원가 부담이 스마트폰 등 세트 수요 위축으로 이어질 수 있다는 우려가 커지고 있습니다.",
+      "why": "메모리 호황의 수혜가 대형 메모리사로 집중되는 반면, 전방 세트 및 모바일 칩 기업은 원가 상승 압박과 수요 위축이라는 양면적 도전에 직면해 있기 때문입니다.",
+      "korea": "국내 대형 메모리 반도체 수출에는 우호적이나, 스마트폰 및 IT 부품 공급망을 영위하는 관련 기업들의 수익성 방어 여부를 확인해야 합니다.",
+      "investor_view": "메모리 반도체 밸류체인과 IT 세트·부품주 간의 실적 차별화 장세에 대비하고 원가 부담 전가 가능성을 점검해야 합니다.",
+      "sources": [
+        {
+          "id": 22,
+          "publisher": "ETODAY",
+          "title": "AI가 띄운 메모리값에 모바일 칩 ‘휘청’…퀄컴, 글로벌 감원 공식화",
+          "url": "https://www.etoday.co.kr/news/view/2662941",
+          "published_at": "2026-12-19T10:46:00+09:00"
+        },
+        {
+          "id": 34,
+          "publisher": "BIZ",
+          "title": "퀄컴, 글로벌 인력감축 공식화…AI 투자붐에 유탄",
+          "url": "https://biz.sbs.co.kr/article_hub/20000353862?division=NAVER",
+          "published_at": "2026-12-19T10:38:00+09:00"
+        },
+        {
+          "id": 39,
+          "publisher": "VIVA100",
+          "title": "퀄컴, 글로벌 인력 감축 공식화⋯메모리값 급등에 스마트폰 수요 위축",
+          "url": "https://www.viva100.com/article/20261219500064",
+          "published_at": "2026-12-19T10:36:00+09:00"
+        }
+      ],
+      "source_count": 3
+    },
+    {
+      "category": "AI·반도체",
+      "impact": "보통",
+      "title": "미 뉴욕증시 기술주 강세와 AMD·앤트로픽 급등…AI 생태계 확장 지속",
+      "summary": "미국 뉴욕증시에서 AMD가 주간 22% 급등하고 앤트로픽이 상장 한 달 만에 시총 2조 달러를 돌파하며 나스닥100 입성을 앞두는 등 AI 관련 기술주가 강세를 보였습니다. 다만 구글 딥마인드 핵심 연구원이 개발 속도 조절을 경고하며 사임하는 등 리스크도 상존합니다.",
+      "why": "글로벌 AI 인프라 투자와 종목별 실적 기대감이 여전히 증시를 지지하는 주요 동력으로 작용하고 있습니다.",
+      "korea": "미국 기술주와 반도체주의 상승 훈풍이 국내 증시의 AI 및 반도체 대형주에 외국인 수급 유입 요인으로 작용할 수 있습니다.",
+      "investor_view": "대외 기술주 모멘텀과 규제·속도 조절론 사이의 변동성에 유의하며 선별적 수급 유입 여부를 확인해야 합니다.",
+      "sources": [
+        {
+          "id": 1,
+          "publisher": "JEMIN",
+          "title": "AMD, 512.84달러 상승 마감…주간 22% 급등에 월가 목표주가 650달러 제시",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853174",
+          "published_at": "2026-12-19T10:56:00+09:00"
+        },
+        {
+          "id": 6,
+          "publisher": "SBS",
+          "title": "구글 핵심연구원도 사임했다…\"'AI체르노빌' 재앙 전 개발속도 줄여야\"",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900637&plink=ORI&cooper=NAVER",
+          "published_at": "2026-12-19T10:55:00+09:00"
+        },
+        {
+          "id": 32,
+          "publisher": "NEWSROAD",
+          "title": "美증시 3대 지수 사흘째 상승…S&P500 1.5% 올라 7300선 회복",
+          "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69877",
+          "published_at": "2026-12-19T10:40:00+09:00"
+        },
+        {
+          "id": 40,
+          "publisher": "이데일리",
+          "title": "앤트로픽, 상장 한 달 만에 시총 2조 달러…나스닥100 입성 앞두고 13%↑",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01869606645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "published_at": "2026-12-19T10:35:00+09:00"
+        }
+      ],
+      "source_count": 4
+    },
+    {
+      "category": "금리·채권",
+      "impact": "낮음",
+      "title": "뉴욕 연은 총재의 추가 긴축 시사 및 환율·유가 동향 점검",
+      "summary": "뉴욕 연은 총재가 AI 붐이 고물가를 자극해 추가 긴축 가능성이 있다고 언급했습니다. 국내 원/달러 환율은 1,344.0원으로 상승했고, 국제유가는 진정세를 보이며 국내 주유소 기름값은 31주째 하락했습니다.",
+      "why": "금리 인하 기대를 경계하는 발언과 달러 강세 압력이 환율 상승 및 외국인 수급에 영향을 미치기 때문입니다.",
+      "korea": "환율 상승세가 지속될 경우 외국인 수급에 부담을 줄 수 있으나, 유가 안정세는 인내 부담을 일부 완화합니다.",
+      "investor_view": "환율 변동성과 미 국채금리 추이에 따른 외국인 자금 이탈 가능성을 모니터링해야 합니다.",
+      "sources": [
+        {
+          "id": 11,
+          "publisher": "MEDIAPEN",
+          "title": "유조선 피격에 급등하던 국제유가 진정세…국내유가는 31주째 하락",
+          "url": "https://www.mediapen.com/news/view/1145963",
+          "published_at": "2026-12-19T10:52:00+09:00"
+        },
+        {
+          "id": 23,
+          "publisher": "WIKITREE",
+          "title": "전국 주유소 기름값 31주째 하락…서울 5주 연속 평균 1800원대 기록",
+          "url": "https://www.wikitree.co.kr/articles/1184602",
+          "published_at": "2026-12-19T10:46:00+09:00"
+        },
+        {
+          "id": 27,
+          "publisher": "BIZ",
+          "title": "뉴욕 연은 총재 \"AI붐, 고물가 자극\"…추가 긴축 가능성 시사",
+          "url": "https://biz.sbs.co.kr/article_hub/20000353863?division=NAVER",
+          "published_at": "2026-12-19T10:44:00+09:00"
+        },
+        {
+          "id": 36,
+          "publisher": "TOPSTARNEWS",
+          "title": "[오늘의금시세] 금값시세 주간 결산…순금 70만원 찍고 하락, 국제금값...",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16304692",
+          "published_at": "2026-12-19T10:38:00+09:00"
+        }
+      ],
+      "source_count": 4
+    }
+  ],
+  "overnight_summary": "뉴욕증시는 반도체주 경계감 속에서도 소비재와 기술주 매수세에 힘입어 S&P 500과 나스닥이 각각 상승 마감했습니다. 10년물 국채금리는 소폭 올랐고 달러인덱스와 원/달러 환율은 상승했습니다.",
+  "overnight_facts": [
+    {
+      "label": "S&P 500",
+      "value": "7,301.33 (+1.46%)"
+    },
+    {
+      "label": "NASDAQ",
+      "value": "24,888.18 (+1.92%)"
+    },
+    {
+      "label": "미 10년물",
+      "value": "4.98% (+0.16%)"
+    },
+    {
+      "label": "원/달러",
+      "value": "1,344.0원 (+0.39%)"
+    }
+  ],
+  "stance": {
+    "title": "반도체 실적 기대와 환율 변동성 속 선별적 수급 대응",
+    "summary": "글로벌 메모리 호황과 기술주 강세 모멘텀이 이어지고 있으나, 환율 상승과 모바일·세트 부문의 원가 부담 우려가 혼재되어 있습니다.",
+    "attitude": "신중한 수급 점검",
+    "interest": "메모리 밸류체인 및 IT 세트·부품주의 실적 둔화 여부",
+    "caution": "원/달러 환율 상승에 따른 외국인 수급 이탈 및 모바일 칩 원가 압박",
+    "execution": "지수 전체보다는 실적 모멘텀이 확실한 반도체 및 인프라 관련주 중심 선별 접근"
+  },
+  "schedule": [],
+  "weekly": {
+    "title": "최근 7일간 AI 반도체 실적 모멘텀과 대외 매크로 변동성 공존",
+    "summary": "마이크론 실적 발표 이후 메모리 공급 부족 전망과 대외 기술주 상승이 지수를 지지했으나, 환율 상승과 인플레이션·긴축 경계감이 상단에 제동을 걸었습니다.",
+    "themes": [
+      "메모리 공급 부족 및 반도체 호황",
+      "AI 인프라 투자 지속과 규제·비용 리스크",
+      "고금리 장기화 경계와 환율 변동성"
+    ]
+  },
+  "monthly": {
+    "title": "최근 30일 데이터 축적 중: AI 규제 노이즈와 실적 장세의 순환매",
+    "summary": "미국의 대중국 반도체 통제 및 AI 수익성 우려로 인한 급등락 장세가 전개된 한 달이었습니다. 정부의 첨단 산업 인프라 투자 지원과 기업들의 실적 호조가 하방을 지지하는 요인으로 작용했습니다.",
+    "watch": [
+      "미국의 대중 반도체 추가 수출 규제 및 통상 압박",
+      "AI 데이터센터 투자 확산과 전력·인프라 수급",
+      "국내 가계부채 및 환율·금리 환경 변화"
+    ]
+  },
+  "risks": [
+    "원/달러 환율의 지속 상승으로 인한 외국인 순매도 전환 가능성",
+    "메모리 가격 급등에 따른 스마트폰 및 세트 수요의 전방위적 위축",
+    "미 연준의 추가 긴축 시사 및 국채금리 상승에 따른 증시 밸류에이션 부담"
+  ],
+  "metrics": [
+    {
+      "label": "공포·탐욕",
+      "value": "40 · 공포",
+      "change": "+8",
+      "tone": "negative",
+      "source": "CNN",
+      "as_of": "2026-12-19T10:57:46.419814+09:00"
+    },
+    {
+      "label": "VIX",
+      "value": "17.39",
+      "change": "-14.67%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-19T06:15:01+09:00"
+    },
+    {
+      "label": "S&P 500",
+      "value": "7,301.33",
+      "change": "+1.46%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-19T06:40:32+09:00"
+    },
+    {
+      "label": "NASDAQ",
+      "value": "24,888.18",
+      "change": "+1.92%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-19T07:15:59+09:00"
+    },
+    {
+      "label": "KOSPI",
+      "value": "5,150.48",
+      "change": "-0.06%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-18T20:05:40+09:00"
+    },
+    {
+      "label": "KOSDAQ",
+      "value": "746.92",
+      "change": "+0.47%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-18T20:05:40+09:00"
+    },
+    {
+      "label": "미 10년물",
+      "value": "4.98%",
+      "change": "+0.16%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-19T04:59:54+09:00"
+    },
+    {
+      "label": "달러인덱스",
+      "value": "106.44",
+      "change": "+0.37%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-19T06:59:58+09:00"
+    },
+    {
+      "label": "원/달러",
+      "value": "1,344.0원",
+      "change": "+0.39%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-19T10:13:47+09:00"
+    },
+    {
+      "label": "WTI",
+      "value": "$81.05",
+      "change": "-0.56%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-19T06:59:53+09:00"
+    }
+  ]
+}
