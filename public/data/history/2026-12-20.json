@@ -1,0 +1,251 @@
+{
+  "meta": {
+    "mode": "live",
+    "generated_at": "2026-12-20T10:45:57.405376+09:00",
+    "article_count": 70,
+    "model": "gemini-3.5-flash-lite",
+    "message": "실제 뉴스와 Gemini 분석이 연결되었습니다.",
+    "collection_warnings": [],
+    "error": ""
+  },
+  "headline": "외국인 수급 이탈과 고금리 변동성 속 반도체 후공정 및 인프라 주목",
+  "deck": "외국인의 11거래일 연속 순매도와 고금리 장기화 우려 속에서 반도체 후공정 투자와 피지컬 AI 관련 산업 동향이 주목받고 있습니다. 내년 메모리 시장의 성장 전망과 함께 대외 매크로 불확실성에 대한 신중한 점검이 필요합니다.",
+  "highlight": "외국인의 11거래일 연속 순매도",
+  "change_from_yesterday": "전 거래일 대비 코스피는 -0.06% 내린 5,150.48, 코스닥은 +0.47% 오른 746.92를 기록했으며, 원/달러 환율은 1,347.0원으로 상승했습니다.",
+  "stories": [
+    {
+      "category": "증시·수급",
+      "impact": "높음",
+      "title": "외국인 11거래일 연속 순매도…연말증시 수급 공백 지속",
+      "summary": "외국인 투자자가 코스피 시장에서 11거래일 연속 순매도를 기록하며 수급 부담이 이어지고 있습니다. 고금리 기조와 환율 변동성 속에서 내년 증시의 향방을 가를 최대 변수로 외국인 수급이 꼽히고 있습니다.",
+      "why": "수급 주체의 부재는 지수의 상단을 제한하고 변동성을 키우는 직접적인 요인으로 작용합니다.",
+      "korea": "대형주 중심의 외국인 매도세가 진정될 때까지 지수 플레이보다는 방어적인 접근이 필요합니다.",
+      "investor_view": "외국인 순매도 전환 여부와 프로그램 수급 흐름을 최우선으로 확인해야 합니다.",
+      "sources": [
+        {
+          "id": 31,
+          "publisher": "YONHAPNEWSTV",
+          "title": "외국인 11거래일째 '팔자'…내년 증시도 최대 변수",
+          "url": "http://www.yonhapnewstv.co.kr/news/MYH20261220103515bCX",
+          "published_at": "2026-12-20T10:36:00+09:00"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "category": "AI·반도체",
+      "impact": "보통",
+      "title": "앰코코리아 송도 테스트동 준공 및 피지컬 AI 생태계 확장",
+      "summary": "인천 송도에 고성능 반도체 후공정 첨단 테스트 시설이 준공되며 AI 반도체 공급망 거점 강화 기대감이 커지고 있습니다. 또한 LG이노텍 등 주요 기업들이 CES 2027을 앞두고 피지컬 AI 관련 솔루션 공개를 예고했습니다.",
+      "why": "AI 인프라 및 후공정 투자는 메모리 호황과 맞물려 관련 장비 및 부품 업체의 실적 가시성을 높여줍니다.",
+      "korea": "반도체 후공정 및 로봇·자율주행 관련 부품·장비 밸류체인에 긍정적입니다.",
+      "investor_view": "실질적인 수주 및 투자 성과가 가시화되는 종목 위주로 선별 접근해야 합니다.",
+      "sources": [
+        {
+          "id": 4,
+          "publisher": "JOONGDO",
+          "title": "앰코코리아, 송도 반도체 테스트동 준공…AI 칩 후공정 허브 도약",
+          "url": "https://www.joongdo.co.kr/web/view.php?key=20261218010006643",
+          "published_at": "2026-12-20T10:44:00+09:00"
+        },
+        {
+          "id": 5,
+          "publisher": "M-I",
+          "title": "인천시, 앰코 송도공장 테스트동 준공…반도체 후공정 강화",
+          "url": "https://www.m-i.kr/news/articleView.html?idxno=2032786",
+          "published_at": "2026-12-20T10:44:00+09:00"
+        },
+        {
+          "id": 16,
+          "publisher": "WORKTODAY",
+          "title": "LG이노텍, CES 2027서 피지컬 AI 핵심 솔루션 40여 종 공개",
+          "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94110",
+          "published_at": "2026-12-20T10:40:00+09:00"
+        },
+        {
+          "id": 26,
+          "publisher": "ETNEWS",
+          "title": "LG이노텍, CES 2027서 로봇용 핵심 부품 대거 공개…피지컬 AI 공략",
+          "url": "https://www.etnews.com/20261220000040",
+          "published_at": "2026-12-20T10:38:00+09:00"
+        }
+      ],
+      "source_count": 4
+    },
+    {
+      "category": "금리·정책",
+      "impact": "보통",
+      "title": "한은 이전 갈등 및 가계부채 관리 기조 속 고금리 부담 지속",
+      "summary": "공공기관 지방 이전 정책을 둘러싼 갈등과 함께 금융시장에서는 고금리 장기화와 하이일드 채권 신용 스프레드 확대에 대한 경계감이 이어지고 있습니다.",
+      "why": "금리와 환율의 변동성 확대는 자금 조달 비용을 높이고 투자 심리에 부정적인 영향을 미칩니다.",
+      "korea": "금융 및 내수 업종 전반에 자금 비용 부담으로 작용할 수 있습니다.",
+      "investor_view": "금리 및 환율 변화에 따른 기업들의 이자 부담과 재무 건전성을 점검해야 합니다.",
+      "sources": [
+        {
+          "id": 1,
+          "publisher": "BUSINESSPLUS",
+          "title": "2027년 증시, 힘겹게 출발할 것",
+          "url": "https://www.businessplus.kr/news/articleView.html?idxno=121755",
+          "published_at": "2026-12-20T10:44:00+09:00"
+        },
+        {
+          "id": 2,
+          "publisher": "YONHAPNEWSTV",
+          "title": "이 대통령, 한은 이전 반발에 \"'나만 빼고' 이전 안 돼\"",
+          "url": "http://www.yonhapnewstv.co.kr/news/AKR202612201043591eU",
+          "published_at": "2026-12-20T10:44:00+09:00"
+        },
+        {
+          "id": 11,
+          "publisher": "WEEKLY",
+          "title": "李대통령 \"정책 독립성, 이전 예외 근거 안 돼\"…한은노조 총리공관 앞...",
+          "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7199742",
+          "published_at": "2026-12-20T10:42:00+09:00"
+        },
+        {
+          "id": 24,
+          "publisher": "SRTIMES",
+          "title": "내년 초 한도 리셋에 '대출 숨통' 트이나…규제 기조는 유지",
+          "url": "http://www.srtimes.kr/news/articleView.html?idxno=220848",
+          "published_at": "2026-12-20T10:38:00+09:00"
+        }
+      ],
+      "source_count": 4
+    }
+  ],
+  "overnight_summary": "뉴욕증시가 기술주 중심의 강세를 보인 가운데, 국내 증시는 외국인 수급 이탈과 고금리·환율 변동성 경계감이 맞물려 혼조세를 보였습니다. 반도체 후공정 및 피지컬 AI 관련 산업의 모멘텀은 지속되고 있습니다.",
+  "overnight_facts": [
+    {
+      "label": "KOSPI",
+      "value": "5,150.48 (-0.06%)"
+    },
+    {
+      "label": "KOSDAQ",
+      "value": "746.92 (+0.47%)"
+    },
+    {
+      "label": "원/달러 환율",
+      "value": "1,347.0원 (+0.61%)"
+    },
+    {
+      "label": "미 10년물 국채금리",
+      "value": "4.98% (+0.16%)"
+    }
+  ],
+  "stance": {
+    "title": "대외 변동성과 수급 공백 속 선별적 리스크 관리",
+    "summary": "외국인 연속 순매도와 고금리 경계감이 공존하는 구간으로, 무리한 추격 매수보다는 실적 기반의 선별적 대응이 필요합니다.",
+    "attitude": "보수적 관점 유지",
+    "interest": "반도체 후공정, 피지컬 AI, 환율 및 외국인 수급",
+    "caution": "외국인 지속 순매도, 고금리 및 환율 상승에 따른 조달 비용 증가",
+    "execution": "지수 방향성 확인 전까지 현금 비중을 관리하며 개별 모멘텀 보유 종목 위주로 대응"
+  },
+  "schedule": [],
+  "weekly": {
+    "title": "최근 7일 주요 경제·증시 동향 분석",
+    "summary": "마이크론 실적 호조 등 반도체 업황 개선 기대감이 유입되었으나, 외국인 수급 이탈과 환율 상승, 고금리 경계감이 지수의 상단을 제한하고 있습니다.",
+    "themes": [
+      "메모리 반도체 호황 및 후공정 투자",
+      "외국인 연속 순매도와 수급 공백",
+      "피지컬 AI 및 첨단 인프라 확장",
+      "고금리 및 환율 변동성"
+    ]
+  },
+  "monthly": {
+    "title": "최근 30일 주요 경제·증시 흐름 점검",
+    "summary": "대외 AI 규제 노이즈와 연준의 금리 정책 변화 속에서 국내 증시는 급등락을 반복하며 변동성이 확대된 한 달이었습니다.",
+    "watch": [
+      "미 연준 통화정책 및 글로벌 금리 경로",
+      "대외 반도체 수출 통제 및 통상 압박",
+      "국내 외국인 자금 이탈 추이",
+      "AI 인프라 투자 및 실적 가시화 여부"
+    ]
+  },
+  "risks": [
+    "외국인 순매도세가 장기화되며 대형주 중심의 추가 수급 이탈 발생",
+    "원/달러 환율의 가파른 상승으로 인한 외국인 투자 심리 악화",
+    "고금리 장기화에 따른 실물 경제 및 기업 조달 비용 부담 가중"
+  ],
+  "metrics": [
+    {
+      "label": "공포·탐욕",
+      "value": "40 · 공포",
+      "change": "+8",
+      "tone": "negative",
+      "source": "CNN",
+      "as_of": "2026-12-20T10:45:57.526308+09:00"
+    },
+    {
+      "label": "VIX",
+      "value": "17.39",
+      "change": "-14.67%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-19T06:15:01+09:00"
+    },
+    {
+      "label": "S&P 500",
+      "value": "7,301.33",
+      "change": "+1.46%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-19T06:40:32+09:00"
+    },
+    {
+      "label": "NASDAQ",
+      "value": "24,888.18",
+      "change": "+1.92%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-19T07:15:59+09:00"
+    },
+    {
+      "label": "KOSPI",
+      "value": "5,150.48",
+      "change": "-0.06%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-18T20:05:40+09:00"
+    },
+    {
+      "label": "KOSDAQ",
+      "value": "746.92",
+      "change": "+0.47%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-18T20:05:40+09:00"
+    },
+    {
+      "label": "미 10년물",
+      "value": "4.98%",
+      "change": "+0.16%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-19T04:59:54+09:00"
+    },
+    {
+      "label": "달러인덱스",
+      "value": "106.44",
+      "change": "+0.37%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-19T06:59:58+09:00"
+    },
+    {
+      "label": "원/달러",
+      "value": "1,347.0원",
+      "change": "+0.61%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-19T12:30:51+09:00"
+    },
+    {
+      "label": "WTI",
+      "value": "$80.69",
+      "change": "-1.01%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-19T06:59:53+09:00"
+    }
+  ]
+}
