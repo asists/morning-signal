@@ -1,0 +1,251 @@
+{
+  "meta": {
+    "mode": "live",
+    "generated_at": "2026-12-21T10:56:46.809781+09:00",
+    "article_count": 70,
+    "model": "gemini-3.5-flash-lite",
+    "message": "실제 뉴스와 Gemini 분석이 연결되었습니다.",
+    "collection_warnings": [],
+    "error": ""
+  },
+  "headline": "뉴욕증시 기술주 강세와 AI 인프라 투자 지속 속 국내 증시 흐름 점검",
+  "deck": "뉴욕증시 기술주 강세와 AI 인프라 확산 흐름이 이어지는 가운데, 국내 증시는 반도체 후공정 및 전력·데이터센터 연계 산업을 중심으로 한 선별적 수급 대응이 요구됩니다.",
+  "highlight": "뉴욕증시 기술주 강세와 AI 인프라 확산",
+  "change_from_yesterday": "전 거래일 대비 코스피는 5,173.34(+2.65%), 코스닥은 749.60(+2.33%)으로 마감했으며, 원/달러 환율은 1,339.0원으로 하락했습니다.",
+  "stories": [
+    {
+      "category": "AI·반도체",
+      "impact": "높음",
+      "title": "글로벌 AI 인프라 투자 확대와 반도체·전력 수요 연계",
+      "summary": "글로벌 차원에서 AI 데이터센터와 반도체, 전력 등에 대한 투자가 이어지며 관련 제조업 및 인프라 수요를 자극하고 있습니다.",
+      "why": "미국 등 주요국의 AI 설비투자 확대와 데이터센터 구축이 아시아 반도체 수출 및 관련 전력·소부장 산업의 핵심 동력으로 작용하기 때문입니다.",
+      "korea": "반도체 수출국인 한국은 글로벌 AI 투자 사이클에 연동되어 반도체 및 전력·에너지 인프라 관련 업종의 수급과 실적 가시성이 중요해집니다.",
+      "investor_view": "단기 변동성 속에서도 AI 인프라 및 반도체 소부장 관련 실적 가시성이 높은 기업 중심으로 선별적 접근이 필요합니다.",
+      "sources": [
+        {
+          "id": 12,
+          "publisher": "BIZ",
+          "title": "2027년 글로벌 경제의 새로운 균형, 금리와 환율의 대전환 [증시타임]",
+          "url": "https://biz.sbs.co.kr/article_hub/20000353988?division=NAVER",
+          "published_at": "2026-12-21T10:54:00+09:00"
+        },
+        {
+          "id": 13,
+          "publisher": "WEEKLYTRADE",
+          "title": "2027 국가별 수출 지도 보니… AI·전력·방산에 진출 기회",
+          "url": "https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102853",
+          "published_at": "2026-12-21T10:54:00+09:00"
+        },
+        {
+          "id": 34,
+          "publisher": "파이낸셜뉴스",
+          "title": "골드만 부회장 \"AI가 물가 낮추려면 수년…연준 당장은 긴축해야\"",
+          "url": "https://www.fnnews.com/news/202612210950027319",
+          "published_at": "2026-12-21T10:53:00+09:00"
+        }
+      ],
+      "source_count": 3
+    },
+    {
+      "category": "산업",
+      "impact": "보통",
+      "title": "국내 주요 기업의 AI 및 피지컬 AI 협력 체계 다각화",
+      "summary": "국내 주요 기업들이 통신, 조선, 모빌리티 등 다양한 산업군에서 인공지능(AI) 및 로보틱스 결합을 본격화하고 있습니다.",
+      "why": "AI 전환(AX)이 단순 소프트웨어를 넘어 피지컬 AI 및 물류·제조 현장 전반으로 확산되고 있기 때문입니다.",
+      "korea": "조선, 통신, 모빌리티 등 전통 주력 산업의 AI 융합이 가속화되며 관련 파트너십 및 기술 적용 기업들의 중장기 모멘텀이 강화됩니다.",
+      "investor_view": "실제 현장 적용과 협력이 가시화되는 AI 융합 관련 업종의 수급 경로를 점검해야 합니다.",
+      "sources": [
+        {
+          "id": 3,
+          "publisher": "이데일리",
+          "title": "KT·MS와 손잡은 아크릴…연세의료원 AI 플랫폼 구축",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02030326645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "published_at": "2026-12-21T10:56:00+09:00"
+        },
+        {
+          "id": 5,
+          "publisher": "TECHNOA",
+          "title": "다쏘시스템과 한화오션, 전략적 업무협약 체결",
+          "url": "http://www.technoa.co.kr/news/articleView.html?idxno=101776",
+          "published_at": "2026-12-21T10:56:00+09:00"
+        },
+        {
+          "id": 20,
+          "publisher": "MEGAECONOMY",
+          "title": "LG CNS, 피지컬 AI 글로벌 경쟁력 입증…가트너 보고서 국내 최초 등재",
+          "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577904503876",
+          "published_at": "2026-12-21T10:54:00+09:00"
+        },
+        {
+          "id": 22,
+          "publisher": "DIZZOTV",
+          "title": "기아, CES 2027서 '차량 그 이상의 PBV' 공개…AI·로봇으로 영역 확장",
+          "url": "https://www.dizzotv.com/site/data/html_dir/2026/12/21/2026122180064.html",
+          "published_at": "2026-12-21T10:54:00+09:00"
+        }
+      ],
+      "source_count": 4
+    },
+    {
+      "category": "금리·채권",
+      "impact": "낮음",
+      "title": "고금리 부담 및 불법 사채 등 취약계층 리스크 지속",
+      "summary": "고금리 환경 속에서 취약계층의 자금 조달 부담과 불법 채권 추심 등의 사회·경제적 문제가 지속되고 있습니다.",
+      "why": "고금리 장기화가 민생 경제와 취약차주의 상환 능력에 지속적인 부담을 주며 금융권 전반의 리스크 관리 필요성을 높이고 있습니다.",
+      "korea": "내수 경기와 소상공인·취약계층의 부실 위험이 금융 업권의 건전성 관리 압박으로 이어질 수 있습니다.",
+      "investor_view": "내수 및 금융 서비스 업종의 건전성 지표와 리스크 관리 기조를 보수적으로 확인해야 합니다.",
+      "sources": [
+        {
+          "id": 10,
+          "publisher": "조선일보",
+          "title": "60만원 빌려주고 하루 연체이자 22만원... 20대 병사 죽음 내몬 불법 사...",
+          "url": "https://www.chosun.com/national/2026/12/21/IX7UAFORRVHHDH6SVODALWZM5U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "published_at": "2026-12-21T10:55:00+09:00"
+        },
+        {
+          "id": 28,
+          "publisher": "WORKTODAY",
+          "title": "하나금융, 대전에 서민금융 통합지원 거점 마련…취약계층 금융사다리...",
+          "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94170",
+          "published_at": "2026-12-21T10:54:00+09:00"
+        },
+        {
+          "id": 38,
+          "publisher": "매일경제",
+          "title": "60만원 빌리니 하루 이자 22만원…빚 독촉 시달리다 휴가 첫날 숨진 장병",
+          "url": "https://www.mk.co.kr/article/12239079",
+          "published_at": "2026-12-21T10:53:00+09:00"
+        }
+      ],
+      "source_count": 3
+    }
+  ],
+  "overnight_summary": "뉴욕증시가 기술주 중심의 강세를 보이고 S&P 500과 나스닥이 상승한 가운데, AI 인프라 투자와 반도체 업황에 대한 기대감이 유지되었습니다.",
+  "overnight_facts": [
+    {
+      "label": "S&P 500",
+      "value": "7,301.33 (+1.46%)"
+    },
+    {
+      "label": "NASDAQ",
+      "value": "24,888.18 (+1.92%)"
+    },
+    {
+      "label": "원/달러",
+      "value": "1,339.7원 (+0.07%)"
+    }
+  ],
+  "stance": {
+    "title": "대외 기술주 반등 속 선별적 수급 대응",
+    "summary": "뉴욕증시 기술주 강세와 AI 인프라 투자 모멘텀이 유입되는 가운데, 환율 안정세와 연동된 실적 중심의 선별적 접근이 요구됩니다.",
+    "attitude": "신중한 낙관",
+    "interest": "AI 인프라, 반도체 소부장, 전력·에너지",
+    "caution": "외국인 수급 공백 및 고금리 장기화 리스크",
+    "execution": "실적 가시성이 높은 핵심 수혜주 중심의 압축 대응"
+  },
+  "schedule": [],
+  "weekly": {
+    "title": "글로벌 AI 인프라 모멘텀과 국내 반도체 수급 연동",
+    "summary": "최근 7일간 데이터 기준, 대외 기술주 흐름과 AI 데이터센터·반도체 투자 확대가 국내 증시의 주요 등락 요인으로 작용했습니다.",
+    "themes": [
+      "AI 인프라 및 데이터센터 투자",
+      "반도체 실적 기대감",
+      "환율 및 외국인 수급 변동성"
+    ]
+  },
+  "monthly": {
+    "title": "금리·환율 변동성 속 AI·반도체 주도권 공방",
+    "summary": "최근 30일간 데이터 축적 중이며, 미 연준의 금리 경로와 대외 통상 압박, AI 수익성 노이즈가 혼재된 장세가 전개되었습니다.",
+    "watch": [
+      "미 연준 추가 금리 인상 경로",
+      "글로벌 AI 칩 수출 통제 및 규제",
+      "국내 반도체 수출 및 실적 개선세"
+    ]
+  },
+  "risks": [
+    "미국 대중국 반도체 수출 통제 및 규제 강화",
+    "고금리 장기화에 따른 내수 부실 및 수급 이탈"
+  ],
+  "metrics": [
+    {
+      "label": "공포·탐욕",
+      "value": "40 · 공포",
+      "change": "+8",
+      "tone": "negative",
+      "source": "CNN",
+      "as_of": "2026-12-21T10:56:47.040182+09:00"
+    },
+    {
+      "label": "VIX",
+      "value": "17.39",
+      "change": "-14.67%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-19T06:15:01+09:00"
+    },
+    {
+      "label": "S&P 500",
+      "value": "7,301.33",
+      "change": "+1.46%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-19T06:40:32+09:00"
+    },
+    {
+      "label": "NASDAQ",
+      "value": "24,888.18",
+      "change": "+1.92%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-19T07:15:59+09:00"
+    },
+    {
+      "label": "KOSPI",
+      "value": "5,173.10",
+      "change": "+0.44%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-21T10:36:40+09:00"
+    },
+    {
+      "label": "KOSDAQ",
+      "value": "757.10",
+      "change": "+1.36%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-21T10:36:40+09:00"
+    },
+    {
+      "label": "미 10년물",
+      "value": "4.98%",
+      "change": "+0.16%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-19T04:59:54+09:00"
+    },
+    {
+      "label": "달러인덱스",
+      "value": "106.25",
+      "change": "-0.04%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-21T10:46:45+09:00"
+    },
+    {
+      "label": "원/달러",
+      "value": "1,339.7원",
+      "change": "+0.07%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-21T10:56:44+09:00"
+    },
+    {
+      "label": "WTI",
+      "value": "$81.33",
+      "change": "+0.10%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-21T10:46:43+09:00"
+    }
+  ]
+}
