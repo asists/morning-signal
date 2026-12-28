@@ -1,0 +1,223 @@
+{
+  "meta": {
+    "mode": "live",
+    "generated_at": "2026-12-28T11:44:50.616208+09:00",
+    "article_count": 70,
+    "model": "gemini-3.5-flash-lite",
+    "message": "실제 뉴스와 Gemini 분석이 연결되었습니다.",
+    "collection_warnings": [],
+    "error": ""
+  },
+  "headline": "코스피 약세와 HBM4E 양산 경쟁 속 반도체 수급 점검",
+  "deck": "미·중 반도체 통제 및 외국인 매도세로 코스피가 조정을 받는 가운데, HBM4E 양산 경쟁과 AI 인프라 투자 모멘텀이 이어지고 있습니다. 반도체 대형주 중심의 수급 이탈 속에서 차별화된 대응이 요구됩니다.",
+  "highlight": "반도체 대형주 중심의 수급 이탈",
+  "change_from_yesterday": "전 거래일 대비 코스피는 5,187.36(-1.13%), 코스닥은 743.48(+0.85%)을 기록했고, 원/달러 환율은 1,334.3원을 기록했습니다.",
+  "stories": [
+    {
+      "category": "AI·반도체",
+      "impact": "높음",
+      "title": "SK하이닉스 HBM4E 8단 양산 돌입…메모리 주도권 경쟁 가속",
+      "summary": "SK하이닉스가 HBM4E 8단 제품의 첫 양산에 돌입하며 삼성전자 등과의 차세대 AI 메모리 주도권 경쟁이 더욱 격화되고 있습니다.",
+      "why": "AI 반도체 수요가 공급을 웃돌면서 메모리 성능과 양산 속도가 실적을 가르는 핵심 변수이기 때문입니다.",
+      "korea": "국내 메모리 반도체 투톱의 기술 경쟁은 관련 소부장 및 후공정 생태계의 수급과 주가 방향성에 직접적인 영향을 미칩니다.",
+      "investor_view": "외국인 수급 이탈 속에서도 차세대 메모리 경쟁력을 보유한 종목에 대한 선별적 접근이 필요합니다.",
+      "sources": [
+        {
+          "id": 28,
+          "publisher": "BIZ",
+          "title": "하이닉스, HBM4E 8단 첫 양산…삼전과 주도권 경쟁",
+          "url": "https://biz.sbs.co.kr/article_hub/20000355283?division=NAVER",
+          "published_at": "2026-12-28T11:41:00+09:00"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "category": "증시",
+      "impact": "보통",
+      "title": "미·중 무역 분쟁 및 대중 반도체 규제 우려 속 코스피 조정",
+      "summary": "미국의 대중국 반도체 수출통제 강화 법안과 관련 갈등이 지속되면서 코스피 지수가 1%대 약세를 보이고 있습니다.",
+      "why": "대외 통상 리스크와 반도체 대형주 부진이 겹치며 지수 전반의 상승 탄력이 둔화되었기 때문입니다.",
+      "korea": "환율 변동성과 외국인 수급 이탈이 대형주 중심의 지수 하방 압력으로 작용하고 있습니다.",
+      "investor_view": "지수 변동성 확대 국면에서 대외 규제 리스크에 노출된 종목의 비중을 점검해야 합니다.",
+      "sources": [
+        {
+          "id": 18,
+          "publisher": "TODAYKOREA",
+          "title": "[특징주] 미·중 희토류 갈등에 관련주 '급등'···상한가 찍은 유니온...",
+          "url": "https://www.todaykorea.co.kr/news/articleView.html?idxno=411066",
+          "published_at": "2026-12-28T11:42:00+09:00"
+        },
+        {
+          "id": 32,
+          "publisher": "POINTE",
+          "title": "코스피 5190선 약세·코스닥 강세…증권가 \"내년 주도주, 반도체에서 AI...",
+          "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89823",
+          "published_at": "2026-12-28T11:40:00+09:00"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "category": "AI·반도체",
+      "impact": "보통",
+      "title": "AI 데이터센터 및 인프라 투자 확대 지속",
+      "summary": "코람코자산운용의 춘천 AI 데이터센터 개발 추진 및 케이뱅크의 AI 전용 데이터센터 신설 등 인프라 투자가 이어지고 있습니다.",
+      "why": "생성형 AI 서비스 확대와 연산 수요 급증으로 국내 전력 및 데이터센터 관련 인프라 수요가 구조적으로 성장하고 있기 때문입니다.",
+      "korea": "AI 인프라 확충은 관련 전력설비, 통신, IT 장비 업종의 중장기 모멘텀으로 작용합니다.",
+      "investor_view": "실질적인 투자 집행과 수주가 가시화되는 인프라 관련 수혜주에 관심을 둘 필요가 있습니다.",
+      "sources": [
+        {
+          "id": 12,
+          "publisher": "한국경제",
+          "title": "코람코, 춘천에 4조원 규모 AI 데이터센터 개발 추진",
+          "url": "https://www.hankyung.com/article/202612285216r",
+          "published_at": "2026-12-28T11:43:00+09:00"
+        },
+        {
+          "id": 24,
+          "publisher": "LIVEBIZ",
+          "title": "케이뱅크, 구로구 AI 데이터센터 신설...AI 서비스 개발·운영 체계 고도...",
+          "url": "https://www.livebiz.today/news/articleView.html?idxno=208110",
+          "published_at": "2026-12-28T11:42:00+09:00"
+        }
+      ],
+      "source_count": 2
+    }
+  ],
+  "overnight_summary": "뉴욕증시에서 S&P 500과 나스닥이 각각 상승 마감한 가운데, 국내 증시는 코스피가 외국인 매도와 반도체 부진으로 1%대 하락세를 보인 반면 코스닥은 강세를 나타냈습니다.",
+  "overnight_facts": [
+    {
+      "label": "KOSPI",
+      "value": "5,187.36 (-1.13%)"
+    },
+    {
+      "label": "KOSDAQ",
+      "value": "743.48 (+0.85%)"
+    },
+    {
+      "label": "원/달러 환율",
+      "value": "1,334.3원 (-0.14%)"
+    },
+    {
+      "label": "미 10년물 국채금리",
+      "value": "5.03% (+0.00%)"
+    }
+  ],
+  "stance": {
+    "title": "외국인 수급 이탈과 AI 메모리 경쟁 속 선별적 대응",
+    "summary": "대외 통상 리스크와 반도체 대형주 조정 속에서 개별 실적과 AI 인프라 모멘텀을 보유한 종목 중심의 신중한 접근이 요구됩니다.",
+    "attitude": "보수적 리스크 관리",
+    "interest": "HBM4E 양산 및 AI 인프라 투자 관련주",
+    "caution": "외국인 수급 이탈 및 미·중 반도체 규제 노이즈",
+    "execution": "대형주 추격 매수를 자제하고 실적 모멘텀이 확인된 종목 위주로 선별 대응"
+  },
+  "schedule": [],
+  "weekly": {
+    "title": "최근 7일 데이터 분석 (확보된 기간 기준)",
+    "summary": "외국인의 반도체 대형주 매도 심화와 차세대 HBM 양산 경쟁이 교차하며 지수 변동성이 커진 한 주였습니다.",
+    "themes": [
+      "외국인 수급 이탈",
+      "HBM4E 양산 경쟁",
+      "AI 데이터센터 투자",
+      "대외 통상 규제 리스크"
+    ]
+  },
+  "monthly": {
+    "title": "최근 30일 데이터 분석 (데이터 축적 중)",
+    "summary": "미 연준의 금리 경로와 대중국 반도체 통제 강화, 국내외 AI 인프라 투자 확대가 증시의 주요 등락 요인으로 작용했습니다.",
+    "watch": [
+      "미·중 반도체 통제법 입법 및 집행 동향",
+      "메모리반도체 수출 및 실적 개선세",
+      "환율 및 외국인 순매수 전환 여부",
+      "AI 데이터센터 및 전력 인프라 투자 속도"
+    ]
+  },
+  "risks": [
+    "미·중 반도체 통제 및 관세 압박의 실물 경제 전이 확대",
+    "외국인 수급의 지속적인 이탈에 따른 대형주 하방 압력 심화",
+    "고금리 장기화에 따른 실물 경기 둔화 우려"
+  ],
+  "metrics": [
+    {
+      "label": "공포·탐욕",
+      "value": "54 · 중립",
+      "change": "+6",
+      "tone": "neutral",
+      "source": "CNN",
+      "as_of": "2026-12-28T11:44:50.661979+09:00"
+    },
+    {
+      "label": "VIX",
+      "value": "14.82",
+      "change": "-5.48%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-25T03:15:00+09:00"
+    },
+    {
+      "label": "S&P 500",
+      "value": "7,430.93",
+      "change": "+0.71%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-25T03:41:06+09:00"
+    },
+    {
+      "label": "NASDAQ",
+      "value": "25,187.15",
+      "change": "+0.63%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-25T04:15:59+09:00"
+    },
+    {
+      "label": "KOSPI",
+      "value": "5,187.36",
+      "change": "-1.13%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-28T11:24:40+09:00"
+    },
+    {
+      "label": "KOSDAQ",
+      "value": "743.48",
+      "change": "+0.85%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-28T11:24:40+09:00"
+    },
+    {
+      "label": "미 10년물",
+      "value": "5.03%",
+      "change": "+0.00%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-25T04:59:54+09:00"
+    },
+    {
+      "label": "달러인덱스",
+      "value": "106.27",
+      "change": "+0.19%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-28T11:34:48+09:00"
+    },
+    {
+      "label": "원/달러",
+      "value": "1,334.3원",
+      "change": "-0.14%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-28T11:44:42+09:00"
+    },
+    {
+      "label": "WTI",
+      "value": "$80.93",
+      "change": "-0.00%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-28T11:34:49+09:00"
+    }
+  ]
+}
