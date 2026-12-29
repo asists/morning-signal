@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "mode": "live",
+    "generated_at": "2026-12-29T13:36:04.652859+09:00",
+    "article_count": 70,
+    "model": "gemini-3.5-flash-lite",
+    "message": "실제 뉴스와 Gemini 분석이 연결되었습니다.",
+    "collection_warnings": [],
+    "error": ""
+  },
+  "headline": "메모리 HBM 경쟁 가속 및 AI 신소재 개발 성과 점검",
+  "deck": "에이전틱 AI 진화에 따라 반도체 메모리 경쟁이 속도에서 용량 중심으로 전환되고 있습니다. 미 10년물 금리 상승과 기업 심리 위축 속에서 실적과 수급 변화에 주목해야 합니다.",
+  "highlight": "메모리 경쟁이 속도에서 용량 중심으로 전환",
+  "change_from_yesterday": "전 거래일 대비 코스피는 5,206.76(+1.32%), 코스닥은 754.00(+2.21%)을 기록했고, 원/달러 환율은 1,332.2원을 기록했습니다.",
+  "stories": [
+    {
+      "category": "AI·반도체",
+      "impact": "높음",
+      "title": "에이전틱 AI 진화에 따른 삼성전자·SK하이닉스의 HBM 용량 경쟁",
+      "summary": "AI 서비스가 에이전틱 AI로 진화하면서 고대역폭메모리(HBM) 경쟁 구도가 기존의 전송 속도 중심에서 용량 중심으로 변화하고 있습니다.",
+      "why": "AI 모델의 고도화로 인해 대규모 데이터 처리와 고용량 메모리 탑재가 필수적인 구조로 바뀌고 있기 때문입니다.",
+      "korea": "미 10년물 금리가 상승(5.04%)하고 원/달러 환율이 1,332.2원을 기록한 가운데, 외국인 수급 변동성과 대형 반도체주의 실적 개선 여부가 지수 방향성을 좌우할 것입니다.",
+      "investor_view": "차세대 메모리 및 AI 인프라 관련 기업의 실적 가시성과 수급 유입 조건을 확인해야 합니다.",
+      "sources": [
+        {
+          "id": 15,
+          "publisher": "매일경제",
+          "title": "‘27만전자’냐 ‘69만전자’냐…증권가도 갈렸다",
+          "url": "https://www.mk.co.kr/article/12244972",
+          "published_at": "2026-12-29T13:34:00+09:00"
+        },
+        {
+          "id": 40,
+          "publisher": "DT",
+          "title": "AI가 더 똑똑해질수록…삼전·SK하닉, HBM ‘속도→용량’ 경쟁",
+          "url": "https://www.dt.co.kr/article/12102952?ref=naver",
+          "published_at": "2026-12-29T13:31:00+09:00"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "category": "AI·반도체",
+      "impact": "보통",
+      "title": "AI 기술 도입 확산과 신소재 개발 자동화 성과",
+      "summary": "국내 반도체 기업들이 인공지능(AI)을 활용해 신소재 물성을 합성 전에 예측함으로써 실험 횟수를 대폭 줄이는 등 제조혁신과 연구개발 자동화가 가속화되고 있습니다.",
+      "why": "AI 기반 DX 및 AX 전환이 제조 공정의 효율성을 높이고 비용을 절감하는 핵심 수단으로 자리 잡았기 때문입니다.",
+      "korea": "정부와 기업의 첨단산업 지원 및 중기부의 AI 중심 조직 개편이 맞물려 관련 생태계 확장이 기대됩니다.",
+      "investor_view": "스마트팩토리 및 AI 솔루션 도입 기업들의 본업 경쟁력 강화 여부를 점검해야 합니다.",
+      "sources": [
+        {
+          "id": 32,
+          "publisher": "4TH",
+          "title": "AI가 바꾸는 신소재 개발 패러다임…실험 75% 줄였다",
+          "url": "http://www.4th.kr/news/articleView.html?idxno=2125134",
+          "published_at": "2026-12-29T13:32:00+09:00"
+        },
+        {
+          "id": 38,
+          "publisher": "NEWS1",
+          "title": "'대상별 지원'서 '분야별 육성'으로…출범 9년 만에 체질 바꾼 중기부",
+          "url": "https://www.news1.kr/industry/sb-founded/6401120",
+          "published_at": "2026-12-29T13:31:00+09:00"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "category": "금리·채권",
+      "impact": "보통",
+      "title": "기업심리 위축 및 가계대출 금리 흐름 점검",
+      "summary": "12월 전산업 기업심리지수가 급락하고 새해 전망이 비관으로 전환된 가운데, 은행 가계대출 금리는 상승세를 지속하고 주담대는 7개월 만에 하락했습니다.",
+      "why": "고금리 장기화와 대내외 경제 불확실성이 기업과 가계의 자금 조달 및 심리에 부담을 주고 있기 때문입니다.",
+      "korea": "시중금리 상승 압력과 채권시장 수급 여건이 민간 자금조달에 미치는 영향을 주시해야 합니다.",
+      "investor_view": "금리 변동에 민감한 업종의 자금 조달 여건과 리스크 관리에 유의해야 합니다.",
+      "sources": [
+        {
+          "id": 1,
+          "publisher": "NOCUTNEWS",
+          "title": "기획처, 2027년 경제성장률 3.9~4.1% 전망 속 민생 중심 재정집행 추진",
+          "url": "https://www.nocutnews.co.kr/news/6628430?utm_source=naver&utm_medium=article&utm_campaign=20261229133415",
+          "published_at": "2026-12-29T13:35:00+09:00"
+        },
+        {
+          "id": 7,
+          "publisher": "LKP",
+          "title": "12월 기업심리 100.7로 급락…새해 전망 97.7 '비관 전환'",
+          "url": "http://www.lkp.news/news/articleView.html?idxno=87708",
+          "published_at": "2026-12-29T13:34:00+09:00"
+        },
+        {
+          "id": 16,
+          "publisher": "G-ENEWS",
+          "title": "11월 은행 가계대출 금리 5.11%…주담대는 7개월 만에 하락",
+          "url": "https://www.g-enews.com/view.php?ud=202612291146121830bb91c46fcd_1",
+          "published_at": "2026-12-29T13:34:00+09:00"
+        }
+      ],
+      "source_count": 3
+    }
+  ],
+  "overnight_summary": "뉴욕증시는 S&P 500과 나스닥이 각각 소폭 하락한 가운데, 미 10년물 국채금리가 상승하고 달러인덱스가 강세를 보였습니다.",
+  "overnight_facts": [
+    {
+      "label": "S&P 500",
+      "value": "7,418.97 (-0.16%)"
+    },
+    {
+      "label": "NASDAQ",
+      "value": "25,090.63 (-0.38%)"
+    },
+    {
+      "label": "미 10년물 국채금리",
+      "value": "5.04% (+0.16%)"
+    },
+    {
+      "label": "달러인덱스",
+      "value": "106.44 (+0.04%)"
+    }
+  ],
+  "stance": {
+    "title": "금리 상승과 AI 메모리 전환 속 선별적 수급 대응",
+    "summary": "미 국채금리 상승과 기업 심리 위축 속에서 반도체 용량 경쟁과 AI 실적 모멘텀을 중심으로 보수적이면서도 선별적인 접근이 필요합니다.",
+    "attitude": "신중함",
+    "interest": "HBM 용량 경쟁, AI 신소재 개발, 채권시장 수급",
+    "caution": "미 10년물 금리 상승 및 기업심리지수 급락",
+    "execution": "외국인 수급 유입 여부와 반도체 대형주의 실적 가시성 확인 후 대응"
+  },
+  "schedule": [],
+  "weekly": {
+    "title": "최근 7일간 AI 메모리 경쟁과 금리·환율 변동성 점검",
+    "summary": "최근 7일 동안 글로벌 AI 인프라 투자 지속과 SK하이닉스·삼성전자의 HBM 양산 및 기술 경쟁이 부각된 반면, 미 금리 경계감과 환율 변동성이 증시 상단을 제한했습니다.",
+    "themes": [
+      "차세대 HBM 메모리 경쟁",
+      "AI 인프라 및 신소재 전환",
+      "금리 및 환율 변동성"
+    ]
+  },
+  "monthly": {
+    "title": "최근 30일간 대외 규제와 실적 장세의 공존 (데이터 축적 중)",
+    "summary": "최근 30일 동안 미국의 대중국 반도체 통제 및 금리 인상 경계 등 대외 노이즈가 반복된 가운데, 국내 증시는 5000선 등락과 함께 메모리 반도체 실적 기대감에 지지력을 보였습니다.",
+    "watch": [
+      "미 연준 금리 경로 및 국채금리",
+      "대중국 반도체 통제 및 통상 압박",
+      "국내 반도체 수출 및 실적 개선세"
+    ]
+  },
+  "risks": [
+    "미 10년물 국채금리의 가파른 상승에 따른 외국인 수급 이탈",
+    "기업심리지수 급락 및 고금리 장기화에 따른 실물 경기 둔화 우려"
+  ],
+  "metrics": [
+    {
+      "label": "공포·탐욕",
+      "value": "52 · 중립",
+      "change": "-2",
+      "tone": "neutral",
+      "source": "CNN",
+      "as_of": "2026-12-29T13:36:04.846538+09:00"
+    },
+    {
+      "label": "VIX",
+      "value": "15.43",
+      "change": "+4.12%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-29T06:15:01+09:00"
+    },
+    {
+      "label": "S&P 500",
+      "value": "7,418.97",
+      "change": "-0.16%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-29T06:36:52+09:00"
+    },
+    {
+      "label": "NASDAQ",
+      "value": "25,090.63",
+      "change": "-0.38%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-29T07:15:59+09:00"
+    },
+    {
+      "label": "KOSPI",
+      "value": "5,206.76",
+      "change": "+1.32%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-29T13:16:00+09:00"
+    },
+    {
+      "label": "KOSDAQ",
+      "value": "754.00",
+      "change": "+2.21%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-29T13:16:00+09:00"
+    },
+    {
+      "label": "미 10년물",
+      "value": "5.04%",
+      "change": "+0.16%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-29T04:59:53+09:00"
+    },
+    {
+      "label": "달러인덱스",
+      "value": "106.44",
+      "change": "+0.04%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-29T13:26:03+09:00"
+    },
+    {
+      "label": "원/달러",
+      "value": "1,332.2원",
+      "change": "-0.08%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-29T13:35:59+09:00"
+    },
+    {
+      "label": "WTI",
+      "value": "$80.95",
+      "change": "+1.33%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-29T13:25:48+09:00"
+    }
+  ]
+}
