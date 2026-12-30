@@ -1,0 +1,194 @@
+{
+  "meta": {
+    "mode": "news-only",
+    "generated_at": "2026-12-30T12:23:54.959886+09:00",
+    "article_count": 70,
+    "model": "gemini-3.5-flash-lite",
+    "message": "실제 뉴스는 연결됐지만 AI 분석은 기본 요약으로 표시됩니다.",
+    "collection_warnings": [],
+    "error": "Gemini 분석 실패: HTTP 503 · UNAVAILABLE"
+  },
+  "headline": "실제 뉴스 수집, AI 분석 대기",
+  "deck": "최신 뉴스는 수집했지만 Gemini 분석에 실패해 기본 요약으로 표시합니다. 다음 자동 실행에서 다시 분석합니다.",
+  "highlight": "기본 요약으로 표시합니다",
+  "change_from_yesterday": "AI 분석이 복구되면 이전 브리핑과의 변화가 다시 표시됩니다.",
+  "stories": [
+    {
+      "category": "AI·반도체",
+      "impact": "보통",
+      "title": "[丙午年 건설사 결산②] 불황 속 내실 다진 건설사, 새로운 성장 기반 확...",
+      "summary": "대형 건설사는 반도체·원전·데이터센터 등으로 사업 영역을 넓혔고, 중견 건설사는 공공공사와 선별... 한화 건설부문과 SK에코플랜트는 각각 복합개발·데이터센터와 반도체를 중심으로 사업구조 재편에 속도를...",
+      "why": "시장 가격과 수급이 이 뉴스에 실제로 반응하는지 확인할 필요가 있습니다.",
+      "korea": "환율과 외국인 수급, 관련 업종의 상대 강도를 함께 확인하세요.",
+      "investor_view": "단일 기사만 보고 추격하지 말고 거래량과 후속 보도를 확인하는 편이 좋습니다.",
+      "sources": [
+        {
+          "id": 1,
+          "publisher": "NEWSPRIME",
+          "title": "[丙午年 건설사 결산②] 불황 속 내실 다진 건설사, 새로운 성장 기반 확...",
+          "url": "http://www.newsprime.co.kr/news/article.html?no=761271",
+          "published_at": "2026-12-30T12:22:00+09:00"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "category": "정책·거시",
+      "impact": "보통",
+      "title": "영주시 사회적경제, 연대와 협력으로 지역의 내일을 연다",
+      "summary": "이 행사는 사회적 가치를 실현해 온 사회적경제인들의 노고를 격려하고, 변화하는 사회연대경제 정책 환경에 대응해 지역 내 다양한 경제 주체들의 협력을 강화하기 위해 마련됐다. 이날 행사는 사회적경제 성과보고를...",
+      "why": "시장 가격과 수급이 이 뉴스에 실제로 반응하는지 확인할 필요가 있습니다.",
+      "korea": "환율과 외국인 수급, 관련 업종의 상대 강도를 함께 확인하세요.",
+      "investor_view": "단일 기사만 보고 추격하지 말고 거래량과 후속 보도를 확인하는 편이 좋습니다.",
+      "sources": [
+        {
+          "id": 3,
+          "publisher": "EROUN",
+          "title": "영주시 사회적경제, 연대와 협력으로 지역의 내일을 연다",
+          "url": "https://www.eroun.net/news/articleView.html?idxno=101010",
+          "published_at": "2026-12-30T12:22:00+09:00"
+        }
+      ],
+      "source_count": 1
+    },
+    {
+      "category": "AI·반도체",
+      "impact": "보통",
+      "title": "유재석, 결국 AI 유료 구독…\"답답해서 안 되겠더라\"",
+      "summary": "유재석이 인공지능(AI) 유료 구독을 시작했다고 밝혔다. 29일 방송된 SBS 예능 프로그램 '틈만나면,'에서는 유재석과 유연석이 게스트 김원희, 허경환과 함께 서울 여의도의 틈새 시간을 찾아 나섰다. 이날 유재석은...",
+      "why": "시장 가격과 수급이 이 뉴스에 실제로 반응하는지 확인할 필요가 있습니다.",
+      "korea": "환율과 외국인 수급, 관련 업종의 상대 강도를 함께 확인하세요.",
+      "investor_view": "단일 기사만 보고 추격하지 말고 거래량과 후속 보도를 확인하는 편이 좋습니다.",
+      "sources": [
+        {
+          "id": 4,
+          "publisher": "뉴시스",
+          "title": "유재석, 결국 AI 유료 구독…\"답답해서 안 되겠더라\"",
+          "url": "https://www.newsis.com/view/NISX20261230_0003929003",
+          "published_at": "2026-12-30T12:22:00+09:00"
+        }
+      ],
+      "source_count": 1
+    }
+  ],
+  "overnight_summary": "수집 시점 기준으로 가장 최근의 주요 이슈를 우선 배치했습니다.",
+  "overnight_facts": [
+    {
+      "label": "수집 기사",
+      "value": "70건"
+    },
+    {
+      "label": "분석 상태",
+      "value": "기본 요약"
+    },
+    {
+      "label": "다음 갱신",
+      "value": "내일 08:00"
+    }
+  ],
+  "stance": {
+    "title": "확인 우선",
+    "summary": "AI 분석이 일시적으로 불안정하므로 원문과 가격 반응을 우선 확인하세요.",
+    "attitude": "추격보다 사실 확인",
+    "interest": "반복 보도가 늘어난 이슈",
+    "caution": "단일 기사 기반 테마",
+    "execution": "외국인 수급과 거래량이 뉴스 방향과 일치하는지 확인하세요."
+  },
+  "schedule": [],
+  "weekly": {
+    "title": "이번 주 흐름",
+    "summary": "정상 분석 데이터가 누적되면 주간 흐름을 제공합니다.",
+    "themes": []
+  },
+  "monthly": {
+    "title": "이번 달 흐름",
+    "summary": "정상 분석 데이터가 누적되면 월간 구조 변화를 제공합니다.",
+    "watch": []
+  },
+  "risks": [
+    "Gemini 분석이 일시적으로 실패했습니다.",
+    "뉴스와 실제 시장 반응이 다를 수 있습니다."
+  ],
+  "metrics": [
+    {
+      "label": "공포·탐욕",
+      "value": "49 · 중립",
+      "change": "-3",
+      "tone": "neutral",
+      "source": "CNN",
+      "as_of": "2026-12-30T12:23:54.979948+09:00"
+    },
+    {
+      "label": "VIX",
+      "value": "15.55",
+      "change": "+0.78%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-30T06:15:01+09:00"
+    },
+    {
+      "label": "S&P 500",
+      "value": "7,393.40",
+      "change": "-0.34%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-30T06:36:57+09:00"
+    },
+    {
+      "label": "NASDAQ",
+      "value": "24,936.33",
+      "change": "-0.61%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-30T07:15:59+09:00"
+    },
+    {
+      "label": "KOSPI",
+      "value": "5,156.56",
+      "change": "-1.56%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-30T12:03:50+09:00"
+    },
+    {
+      "label": "KOSDAQ",
+      "value": "771.40",
+      "change": "+1.26%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-30T12:03:50+09:00"
+    },
+    {
+      "label": "미 10년물",
+      "value": "5.06%",
+      "change": "+0.56%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-30T04:59:53+09:00"
+    },
+    {
+      "label": "달러인덱스",
+      "value": "106.83",
+      "change": "+0.02%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-30T12:13:52+09:00"
+    },
+    {
+      "label": "원/달러",
+      "value": "1,336.6원",
+      "change": "-0.04%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-30T12:23:48+09:00"
+    },
+    {
+      "label": "WTI",
+      "value": "$78.50",
+      "change": "-0.54%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-30T12:13:43+09:00"
+    }
+  ]
+}
