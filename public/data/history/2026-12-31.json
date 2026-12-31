@@ -1,0 +1,236 @@
+{
+  "meta": {
+    "mode": "live",
+    "generated_at": "2026-12-31T12:32:50.512960+09:00",
+    "article_count": 70,
+    "model": "gemini-3.5-flash-lite",
+    "message": "실제 뉴스와 Gemini 분석이 연결되었습니다.",
+    "collection_warnings": [],
+    "error": ""
+  },
+  "headline": "뉴욕증시 하락 및 AI 통제 리스크 대두 속 보수적 수급 점검",
+  "deck": "미국 증시가 약세를 보이고 AI 통제력 상실 우려 및 규제 리스크가 부각되는 가운데, 국내 증시는 환율과 외국인 수급 변동성에 대비한 선별적 접근이 필요합니다.",
+  "highlight": "환율과 외국인 수급 변동성에 대비한 선별적 접근",
+  "change_from_yesterday": "미국 S&P 500(-0.84%)과 나스닥(-0.83%)의 하락 마감에 이어, 미 10년물 국채금리는 5.06%를 기록했고 원/달러 환율은 1,328.5원으로 소폭 하락했습니다.",
+  "stories": [
+    {
+      "category": "AI·반도체",
+      "impact": "보통",
+      "title": "마이크로소프트 AI 최고경영자 '내년 AI 통제 상실 사고 발생' 경고",
+      "summary": "마이크로소프트 무스타파 술레이만 AI 부문 CEO는 내년에 사람이 AI를 통제하지 못하는 심각한 사고가 발생할 수 있다고 경고했으며, 앤트로픽 CEO 역시 모델 개발 속도보다 보안 투자를 늘려야 한다고 강조했습니다.",
+      "why": "글로벌 빅테크 리더들의 AI 안전성 경고와 규제 강화 목소리가 확산되면서 기술주 전반의 투자 심리에 단기적 노이즈로 작용할 수 있습니다.",
+      "korea": "국내 AI 에이전트 및 첨단 기술 관련 기업들의 보안 기준 강화 및 윤리 원칙 준수 요구가 커질 수 있습니다.",
+      "investor_view": "AI 관련 기술주 투자 시 실적 가시성과 함께 보안·윤리적 리스크 대응 능력을 점검해야 합니다.",
+      "sources": [
+        {
+          "id": 14,
+          "publisher": "파이낸셜뉴스",
+          "title": "MS AI 대표 \"내년에 인간이 AI 통제 놓치는 사고 발생\" 경고",
+          "url": "https://www.fnnews.com/news/202612311150589436",
+          "published_at": "2026-12-31T12:29:00+09:00"
+        },
+        {
+          "id": 3,
+          "publisher": "NEWSIAN",
+          "title": "카카오, 새 AI 윤리 원칙 발표…에이전트 '사전 승인' 도입",
+          "url": "https://www.newsian.co.kr/news/articleView.html?idxno=104239",
+          "published_at": "2026-12-31T12:32:00+09:00"
+        },
+        {
+          "id": 35,
+          "publisher": "이데일리",
+          "title": "\"AI 개발 늦어져도 보안 우선하겠다\"…앤트로픽 CEO 선언",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02706006645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "published_at": "2026-12-31T12:24:00+09:00"
+        }
+      ],
+      "source_count": 3
+    },
+    {
+      "category": "AI·반도체",
+      "impact": "높음",
+      "title": "LG전자, CES 2027서 AI 통합 전장 솔루션 '온스파이어' 공개",
+      "summary": "LG전자는 내년 1월 미국 라스베이거스에서 열리는 CES 2027에서 인공지능을 중심으로 차량 내 기능을 통합한 전장 솔루션 'LG 온스파이어'를 선보이며 하드웨어와 소프트웨어를 아우르는 사업 확장에 나섭니다.",
+      "why": "전장 사업의 고도화와 AI 융합 가속화는 관련 부품 및 IT 인프라 생태계에 긍정적인 모멘텀을 제공합니다.",
+      "korea": "국내 전장 부품 및 IT·소프트웨어 관련 업종의 신사업 확장성과 글로벌 경쟁력을 주목해야 합니다.",
+      "investor_view": "CES 등 주요 글로벌 행사를 앞둔 전장 및 AI 융합 관련 기업들의 수주 및 협력 성과를 확인하는 전략이 유리합니다.",
+      "sources": [
+        {
+          "id": 2,
+          "publisher": "SLIST",
+          "title": "LG전자, 내달 CES서 AI 자동차 설루션 'LG 온스파이어' 공개",
+          "url": "https://www.slist.kr/news/articleView.html?idxno=793935",
+          "published_at": "2026-12-31T12:32:00+09:00"
+        },
+        {
+          "id": 10,
+          "publisher": "ASIATIME",
+          "title": "LG전자, 부품 넘어 AI 통합 전장 승부수…‘온스파이어’ CES 2027서 공개",
+          "url": "https://www.asiatime.co.kr/article/20261231500193",
+          "published_at": "2026-12-31T12:30:00+09:00"
+        }
+      ],
+      "source_count": 2
+    },
+    {
+      "category": "환율·수급",
+      "impact": "보통",
+      "title": "월가의 S&P500 낙관론 속 일부 반도체 실적 의존도 우려 공존",
+      "summary": "월가에서는 내년 S&P500 상승 전망을 유지하고 있으나, 기업 실적 성장세가 엔비디아와 마이크론 등 일부 반도체 기업에 지나치게 편중되어 있다는 지적이 나오고 있습니다.",
+      "why": "글로벌 증시의 반도체 실적 집중 현상은 대외 매크로 변동성에 따른 지수 민감도를 높이는 요인입니다.",
+      "korea": "국내 반도체 대장주와 수출 중심 종목들의 실적 쏠림 현상 및 외국인 수급 방향성에 주의를 기울여야 합니다.",
+      "investor_view": "대외 지수 변동성에 대비해 실적 모멘텀이 확실한 개별 종목 중심으로 포트폴리오를 압축하는 것이 안전합니다.",
+      "sources": [
+        {
+          "id": 40,
+          "publisher": "뉴시스",
+          "title": "AI 거품론에도 월가는 '더 간다'…내년 S&P500 6~23% 상승 전망",
+          "url": "https://www.newsis.com/view/NISX20261231_0003931109",
+          "published_at": "2026-12-31T12:23:00+09:00"
+        },
+        {
+          "id": 15,
+          "publisher": "METROSEOUL",
+          "title": "AI가 바꾼 부의 지도…투자 성적표는 ‘극과 극’",
+          "url": "https://www.metroseoul.co.kr/article/20261231500118",
+          "published_at": "2026-12-31T12:28:00+09:00"
+        }
+      ],
+      "source_count": 2
+    }
+  ],
+  "overnight_summary": "뉴욕증시는 S&P 500(-0.84%)과 나스닥(-0.83%)이 하락 마감한 가운데, 미 10년물 국채금리는 5.06%를 기록했고 달러인덱스는 106.97로 소폭 내렸습니다. 원/달러 환율은 1,328.5원으로 마감했습니다.",
+  "overnight_facts": [
+    {
+      "label": "S&P 500",
+      "value": "7,331.44 (-0.84%)"
+    },
+    {
+      "label": "NASDAQ",
+      "value": "24,729.82 (-0.83%)"
+    },
+    {
+      "label": "미 10년물",
+      "value": "5.06% (-0.16%)"
+    },
+    {
+      "label": "원/달러",
+      "value": "1,328.5원 (-0.15%)"
+    }
+  ],
+  "stance": {
+    "title": "대외 기술주 노이즈 속 보수적 리스크 관리",
+    "summary": "미증시 하락 및 AI 안전성 경고 등 대외 불확실성이 공존함에 따라, 무리한 추격 매수보다는 환율과 외국인 수급을 확인하며 보수적으로 대응해야 합니다.",
+    "attitude": "보수적",
+    "interest": "전장 및 AI 융합 솔루션, 실적 기반 개별 종목",
+    "caution": "AI 통제 리스크 및 대외 기술주 쏠림에 따른 변동성",
+    "execution": "외국인 수급 방향성을 체크하고 실적 가시성이 높은 종목 위주로 선별 접근"
+  },
+  "schedule": [],
+  "weekly": {
+    "title": "최근 7일 데이터 기반 수급 및 실적 점검",
+    "summary": "확보된 기간 동안 대외 통상 노이즈와 AI 메모리 경쟁 심화 속에서 외국인 수급 이탈과 반도체 대형주 중심의 변동성이 관찰되었습니다.",
+    "themes": [
+      "HBM 등 차세대 메모리 경쟁",
+      "대외 AI 규제 및 통상 노이즈",
+      "환율 변동성 및 외국인 수급"
+    ]
+  },
+  "monthly": {
+    "title": "최근 30일 데이터 기반 시장 흐름 진단",
+    "summary": "확보된 기간 동안 미 연준의 금리 인상 기조와 AI 수익성 우려, 반도체 수출 호조가 교차하며 증시가 등락을 거듭했습니다.",
+    "watch": [
+      "미 연준 추가 금리 인상 및 물가 지표",
+      "글로벌 AI 인프라 투자 및 반도체 수요",
+      "원/달러 환율 및 외국인 수급 추이",
+      "대중국 반도체 수출 통제 법안 영향"
+    ]
+  },
+  "risks": [
+    "미국 국채금리 추가 상승에 따른 글로벌 유동성 축소",
+    "AI 안전성 우려 확산에 따른 빅테크 투자 심리 위축",
+    "지정학적 리스크 및 환율 급변동에 따른 외국인 자금 이탈"
+  ],
+  "metrics": [
+    {
+      "label": "공포·탐욕",
+      "value": "44 · 공포",
+      "change": "-5",
+      "tone": "negative",
+      "source": "CNN",
+      "as_of": "2026-12-31T12:32:50.716193+09:00"
+    },
+    {
+      "label": "VIX",
+      "value": "16.82",
+      "change": "+8.17%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-31T06:15:01+09:00"
+    },
+    {
+      "label": "S&P 500",
+      "value": "7,331.44",
+      "change": "-0.84%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-31T06:31:57+09:00"
+    },
+    {
+      "label": "NASDAQ",
+      "value": "24,729.82",
+      "change": "-0.83%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-31T07:15:59+09:00"
+    },
+    {
+      "label": "KOSPI",
+      "value": "5,177.80",
+      "change": "-1.16%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-30T20:05:40+09:00"
+    },
+    {
+      "label": "KOSDAQ",
+      "value": "779.11",
+      "change": "+2.27%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-30T20:05:40+09:00"
+    },
+    {
+      "label": "미 10년물",
+      "value": "5.06%",
+      "change": "-0.16%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-31T04:59:54+09:00"
+    },
+    {
+      "label": "달러인덱스",
+      "value": "106.97",
+      "change": "-0.03%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-31T12:22:48+09:00"
+    },
+    {
+      "label": "원/달러",
+      "value": "1,328.5원",
+      "change": "-0.15%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-31T12:32:49+09:00"
+    },
+    {
+      "label": "WTI",
+      "value": "$78.88",
+      "change": "",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-31T12:04:57+09:00"
+    }
+  ]
+}
