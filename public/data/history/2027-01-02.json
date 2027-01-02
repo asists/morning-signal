@@ -1,0 +1,268 @@
+{
+  "meta": {
+    "mode": "live",
+    "generated_at": "2027-01-02T12:15:23.775772+09:00",
+    "article_count": 70,
+    "model": "gemini-3.5-flash-lite",
+    "message": "실제 뉴스와 Gemini 분석이 연결되었습니다.",
+    "collection_warnings": [],
+    "error": ""
+  },
+  "headline": "미국의 이란 재공습과 국제유가 급등 속 국내 증시 리스크 관리",
+  "deck": "미·이스라엘의 이란 재공습으로 브렌트유가 90달러를 웃도는 등 국제유가가 급등하고 미 국채금리가 상승하면서 국내 증시의 변동성 확대가 예상됩니다. 연초 환율 흐름과 지정학적 리스크에 따른 보수적인 수급 점검이 필요합니다.",
+  "highlight": "미·이스라엘의 이란 재공습으로 브렌트유가 90달러를 웃도는 등 국제유가가 급등",
+  "change_from_yesterday": "미국 S&P 500(-0.90%)과 나스닥(-0.96%)이 약세 마감한 가운데, 미 10년물 국채금리는 5.20%를 기록했고 원/달러 환율은 1,326.8원으로 하락했습니다.",
+  "stories": [
+    {
+      "category": "지정학 및 원자재",
+      "impact": "높음",
+      "title": "미·이스라엘의 이란 재공습과 브렌트유 급등",
+      "summary": "미국과 이스라엘이 이란을 재공격하면서 런던 ICE 선물거래소의 3월 인도분 브렌트유가 7.13% 오른 배럴당 90.33달러로 치솟았으며, 호르무즈 해협 봉쇄 위험 등 지정학적 위기가 고조되었습니다.",
+      "why": "새해 연초부터 이어진 미국의 중동 군사 작전이 글로벌 에너지 공급망 교란 우려를 키우고 인플레이션 압력을 자극하고 있기 때문입니다.",
+      "korea": "국제유가 상승은 국내 수입 물가와 에너지 비용에 부담을 주며, 원유 수급과 정유·화학 업종의 비용 구조에 직접적인 영향을 미칩니다.",
+      "investor_view": "에너지 가격 변동성에 따른 원유 수급 경로를 모니터링하고, 정유·방산 등 관련 수혜 및 피해주를 선별적으로 확인해야 합니다.",
+      "sources": [
+        {
+          "id": 3,
+          "publisher": "JEMIN",
+          "title": "미 중부사령부, 이란 혁명수비대 겨냥 군사작전 발표…민간인 대피 권고",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=856878",
+          "published_at": "2027-01-02T12:12:00+09:00"
+        },
+        {
+          "id": 26,
+          "publisher": "MEDIAFINE",
+          "title": "미-이스라엘 이란 공습에 중동 위기 고조... 산업부 원유 비상수급점검...",
+          "url": "https://www.mediafine.co.kr/news/articleView.html?idxno=97884",
+          "published_at": "2027-01-02T12:00:00+09:00"
+        },
+        {
+          "id": 28,
+          "publisher": "BIZ",
+          "title": "유가 재급등…브렌트유 100달러 육박",
+          "url": "https://biz.heraldcorp.com/article/10986211?ref=naver",
+          "published_at": "2027-01-02T12:00:00+09:00"
+        },
+        {
+          "id": 37,
+          "publisher": "DT",
+          "title": "‘폭주’ 트럼프, 쿠바 공습 나흘 만에 이란 또 때렸다",
+          "url": "https://www.dt.co.kr/article/12103448?ref=naver",
+          "published_at": "2027-01-02T11:58:00+09:00"
+        }
+      ],
+      "source_count": 4
+    },
+    {
+      "category": "금리 및 채권",
+      "impact": "높음",
+      "title": "미 10년물 국채금리 5% 상회 및 연준 긴축 경계",
+      "summary": "유가 급등과 미국의 정제 구리 관세 등 보호무역 조치가 겹치면서 미 10년물 국채금리가 5.20%를 기록하는 등 고금리 환경이 지속되고 있습니다.",
+      "why": "글로벌 인플레이션 압력 재자극과 연준의 추가 긴축 가능성이 맞물려 안전자산 선호와 금리 상승 압력이 커졌기 때문입니다.",
+      "korea": "미 국채금리 상승은 원/달러 환율의 변동성을 키우고, 외국인 투자자의 국내 증시 수급 이탈 압력으로 작용할 수 있습니다.",
+      "investor_view": "달러인덱스와 미 국채금리 추이를 확인하고, 환율 상승에 따른 대형 수출주와 외국인 수급 변화를 주시해야 합니다.",
+      "sources": [
+        {
+          "id": 1,
+          "publisher": "GOODKYUNG",
+          "title": "[다음주 환율전망] 연준 추가 긴축에 강달러 지속…연초 수급·美 경제지...",
+          "url": "https://www.goodkyung.com/news/articleView.html?idxno=295026",
+          "published_at": "2027-01-02T12:14:00+09:00"
+        },
+        {
+          "id": 15,
+          "publisher": "COINREADERS",
+          "title": "비트코인(BTC) 공습 전 1,400달러 먼저 털렸다…낙폭 절반 넘어",
+          "url": "http://coinreaders.com/282599",
+          "published_at": "2027-01-02T12:02:00+09:00"
+        },
+        {
+          "id": 17,
+          "publisher": "CBCI",
+          "title": "[속보] 비트코인, 하루 만에 4% 넘게 빠지며 4만7,000달러대로…도지코...",
+          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=640732",
+          "published_at": "2027-01-02T12:02:00+09:00"
+        },
+        {
+          "id": 38,
+          "publisher": "DEALSITE",
+          "title": "새해 첫날 이란 때린 트럼프…국제유가 다시 100달러 넘나",
+          "url": "https://dealsite.co.kr/articles/175722",
+          "published_at": "2027-01-02T11:56:00+09:00"
+        }
+      ],
+      "source_count": 4
+    },
+    {
+      "category": "AI 및 반도체",
+      "impact": "보통",
+      "title": "국내 주요 기업의 AI·반도체 신년 전략 및 인프라 투자 가속",
+      "summary": "삼성전자와 SK하이닉스 등 주요 기업들이 AI 결합과 첨단 반도체 역량 강화를 위한 신년 구상을 밝히며 미래 성장 동력 확보에 나섰습니다.",
+      "why": "글로벌 AI 인프라 수요 지속과 산업 전반의 AI 전환 속도 가속화에 대응하기 위한 필수적인 행보입니다.",
+      "korea": "반도체 수출 호조와 AI 인프라 투자는 코스피 하방을 지지하는 핵심 동력이지만, 대외 규제 리스크와 맞물려 업종별 차별화가 나타날 수 있습니다.",
+      "investor_view": "반도체 및 AI 관련 정책 수혜주와 실적 개선 기대주를 중심으로 선별적인 접근이 유리합니다.",
+      "sources": [
+        {
+          "id": 2,
+          "publisher": "VIEW",
+          "title": "[신년 인터뷰] 김이강 서구청장 \"서창 호남 반도체 전진기지 육성\"",
+          "url": "https://view.asiae.co.kr/article/2027010212112682874",
+          "published_at": "2027-01-02T12:13:00+09:00"
+        },
+        {
+          "id": 6,
+          "publisher": "SEOULTIMES",
+          "title": "[CEO 위클리] 삼성전자 이재용 2일 사장단과 신년 만찬…신세계 정용진...",
+          "url": "https://www.seoultimes.news/news/article.html?no=2000104273",
+          "published_at": "2027-01-02T12:10:00+09:00"
+        },
+        {
+          "id": 25,
+          "publisher": "뉴시스",
+          "title": "[현장] \"삼전·닉스 덕에 큰 수혜\"…日최대 반도체 전시회서 '시선 집중...",
+          "url": "https://www.newsis.com/view/NISX20261211_0003905165",
+          "published_at": "2027-01-02T12:00:00+09:00"
+        },
+        {
+          "id": 39,
+          "publisher": "DAILY",
+          "title": "[신년사] 곽노정 SK하이닉스 대표 \"AI가 바꾸는 속도보다 더 빨리 변해야...",
+          "url": "https://daily.hankooki.com/news/articleView.html?idxno=1440879",
+          "published_at": "2027-01-02T11:56:00+09:00"
+        }
+      ],
+      "source_count": 4
+    }
+  ],
+  "overnight_summary": "미국과 이스라엘의 이란 재공습으로 지정학적 긴장이 고조되며 브렌트유가 배럴당 90달러를 돌파했고, 미 10년물 국채금리가 5.20%를 기록하는 등 인플레이션 경계감이 확대되었습니다.",
+  "overnight_facts": [
+    {
+      "label": "브렌트유",
+      "value": "배럴당 90.33달러 (+7.13%)"
+    },
+    {
+      "label": "미 10년물 국채금리",
+      "value": "5.20% (+2.85%)"
+    },
+    {
+      "label": "원/달러 환율",
+      "value": "1,326.8원"
+    }
+  ],
+  "stance": {
+    "title": "지정학 리스크와 고금리 경계 속 보수적 수급 점검",
+    "summary": "중동 정세 불안에 따른 유가 급등과 미 국채금리 상승세가 겹치며 시장 변동성이 커진 상태입니다.",
+    "attitude": "보수적 대응",
+    "interest": "국제유가 추이 및 외국인 수급 동향",
+    "caution": "지정학적 충돌 확대로 인한 인플레이션 재자극 및 환율 변동성",
+    "execution": "대외 매크로 지표 확인 후 실적 기반 우량주 위주로 선별 대응"
+  },
+  "schedule": [],
+  "weekly": {
+    "title": "연초 지정학 리스크와 금리 변동성 분석",
+    "summary": "최근 7일간 데이터가 부족하여 확보된 연말연시 기간 동안의 미 중동 공습, 유가 급등, 미 국채금리 상승 및 반도체 섹터의 움직임을 바탕으로 분석했습니다.",
+    "themes": [
+      "미·중동 지정학적 충돌과 유가 급등",
+      "미 10년물 국채금리 5% 상회",
+      "반도체 수출 및 AI 인프라 투자 지속",
+      "외국인 수급 및 환율 변동성"
+    ]
+  },
+  "monthly": {
+    "title": "데이터 축적 중",
+    "summary": "최근 30일 데이터가 부족하여 현재 시장 지표와 뉴스를 바탕으로 데이터를 축적 중입니다.",
+    "watch": [
+      "미 연준 추가 긴축 및 금리 경로",
+      "중동 지정학 리스크 및 국제유가 안정 여부",
+      "국내 반도체 대형주 수출 및 실적 개선세",
+      "원/달러 환율과 외국인 순매수 전환 여부"
+    ]
+  },
+  "risks": [
+    "중동 분쟁 장기화로 인한 국제유가 100달러 돌파 및 글로벌 공급망 차질 심화",
+    "미 국채금리 추가 상승에 따른 외국인 자금의 국내 증시 이탈 가속화",
+    "미·중 반도체 규제 격화에 따른 국내 IT·반도체 기업 실적 불확실성 증대"
+  ],
+  "metrics": [
+    {
+      "label": "공포·탐욕",
+      "value": "41 · 공포",
+      "change": "-0",
+      "tone": "negative",
+      "source": "CNN",
+      "as_of": "2027-01-02T12:15:23.855445+09:00"
+    },
+    {
+      "label": "VIX",
+      "value": "17.69",
+      "change": "+5.17%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2027-01-01T06:15:01+09:00"
+    },
+    {
+      "label": "S&P 500",
+      "value": "7,265.61",
+      "change": "-0.90%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2027-01-01T06:30:26+09:00"
+    },
+    {
+      "label": "NASDAQ",
+      "value": "24,493.17",
+      "change": "-0.96%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2027-01-01T07:15:59+09:00"
+    },
+    {
+      "label": "KOSPI",
+      "value": "5,177.80",
+      "change": "-1.16%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-30T20:05:40+09:00"
+    },
+    {
+      "label": "KOSDAQ",
+      "value": "779.11",
+      "change": "+2.27%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2026-12-30T20:05:40+09:00"
+    },
+    {
+      "label": "미 10년물",
+      "value": "5.20%",
+      "change": "+2.85%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2027-01-01T04:59:54+09:00"
+    },
+    {
+      "label": "달러인덱스",
+      "value": "107.45",
+      "change": "+0.42%",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2027-01-01T08:00:03+09:00"
+    },
+    {
+      "label": "원/달러",
+      "value": "1,326.8원",
+      "change": "-0.51%",
+      "tone": "negative",
+      "source": "Yahoo Finance",
+      "as_of": "2027-01-01T19:30:20+09:00"
+    },
+    {
+      "label": "WTI",
+      "value": "$80.64",
+      "change": "",
+      "tone": "positive",
+      "source": "Yahoo Finance",
+      "as_of": "2027-01-01T06:59:58+09:00"
+    }
+  ]
+}
